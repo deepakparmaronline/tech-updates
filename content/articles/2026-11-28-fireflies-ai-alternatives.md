@@ -49,7 +49,7 @@ Capture method matters first. A bot-based assistant joins a video call and can b
 
 We also checked the plan pages rather than relying on old comparison posts. A free tier can have a monthly transcription cap, a meeting-count cap, a short history window or fewer export options. Those limits can matter more than the headline price.
 
-## Best Fireflies AI Alternatives
+## Best Alternatives
 
 ### 1. Otter.ai: best for live transcription
 
