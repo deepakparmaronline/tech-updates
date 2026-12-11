@@ -12,6 +12,15 @@ const authorityFiles = [
   "perplexity-ai-questions-all-keywords-us-kd-0-49-2026-10-13.csv",
 ];
 
+const decemberQueues = {
+  NVIDIA: "nvidia",
+  n8n: "n8n",
+  NotebookLM: "notebooklm",
+  "GitHub Copilot": "github-copilot",
+  "AI Agents": "ai-agents",
+};
+const decemberDate = "2026-12-11";
+
 const alternativesFiles = [
   "base44-alternatives-all-keywords-us-kd-0-49-2026-10-13.csv",
   "bolt-new-alternatives-all-keywords-us-kd-0-49-2026-10-13.csv",
@@ -110,6 +119,20 @@ function authorityRelevant(category, keyword) {
     return /\bgemini\b/.test(value) && !astrologyNoise.test(value);
   }
   if (category === "Perplexity") return /\bperplexity\b/.test(value);
+  if (category === "NVIDIA") {
+    const technology = /\b(drivers?|gpus?|graphics|cards?|geforce|rtx|gtx|cuda|tensor\w*|jetson|blackwell|dlss|broadcast|g-sync|gsync|overlay|record\w*|replay|shield|app|panel|glcache|dxcache|containers?|chips?|chipsets?|linux|windows|physx|opencl|frame\w*|display|monitors?|gaming|games?|ai|certification)\b/;
+    const investment = /\b(stocks?|shares|dividends?|earnings?|invest\w*|buyback|valuation|market cap)\b/;
+    return /\bnvidia\b/.test(value) && technology.test(value) && !investment.test(value);
+  }
+  if (category === "n8n") return /\bn8n\b/.test(value);
+  if (category === "NotebookLM") return /\bnotebook\s?lm\b/.test(value);
+  if (category === "GitHub Copilot") {
+    return /\bco[ -]?pilot\b/.test(value) && /\b(github|vs ?code|visual studio|jetbrains|intellij|pycharm|neovim)\b/.test(value);
+  }
+  if (category === "AI Agents") {
+    return /\b(?:ai (?:\w+ ){0,2}agents?|agents? (?:in|of) (?:ai|artificial intelligence)|artificial intelligence agents?|agentic ai)\b/.test(value)
+      && !/\b(real estate|insurance|travel|dea|fbi) agents?\b/.test(value);
+  }
   return false;
 }
 
@@ -151,27 +174,54 @@ async function loadAndClean(file) {
   return clean.map((row) => ({ ...row, source_file: `data/semrush-exports/${file}` }));
 }
 
+// Native exports omit relevance and metric update dates. Keep those fields empty.
+async function loadNativeQuestions([category, stem]) {
+  const file = `${stem}-questions-all-keywords-us-kd-0-49-${decemberDate}.csv`;
+  const rows = parseCsv(await fs.readFile(path.join(exportDir, file), "utf8"));
+  return rows.map((row) => {
+    if (!row.Keyword || !/^\d+$/.test(row["Keyword Difficulty"]) || !/^\d+$/.test(row.Volume)) {
+      throw new Error(`Invalid keyword or metrics in ${file}`);
+    }
+    return {
+      category,
+      keyword: row.Keyword,
+      intent: row.Intent,
+      volume: row.Volume,
+      kd: row["Keyword Difficulty"],
+      cpc_usd: row["CPC (USD)"],
+      serp_features: row["SERP Features"],
+      captured_on: decemberDate,
+      source_file: `data/semrush-exports/${file}`,
+    };
+  });
+}
+
 await fs.mkdir(queueDir, { recursive: true });
 
 const authorityRows = (await Promise.all(authorityFiles.map(loadAndClean))).flat();
+authorityRows.push(...(await Promise.all(Object.entries(decemberQueues).map(loadNativeQuestions))).flat());
 const authorityByCategory = new Map();
+const assignedKeywords = new Set();
 
 for (const row of authorityRows) {
   const kd = metricNumber(row.kd);
   const volume = metricNumber(row.volume);
   if (kd > 49 || volume < 1 || !authorityRelevant(row.category, row.keyword)) continue;
+  const keyword = normalizedKeyword(row.keyword);
+  if (row.captured_on && assignedKeywords.has(keyword)) continue;
+  assignedKeywords.add(keyword);
   const queueRow = {
     priority_score: score(row),
     category: row.category,
-    primary_keyword: normalizedKeyword(row.keyword),
+    primary_keyword: keyword,
     intent: row.intent,
     volume,
     kd,
-    relevance: metricNumber(row.relevance),
+    relevance: row.relevance == null ? "" : metricNumber(row.relevance),
     cpc_usd: row.cpc_usd,
     serp_features: row.serp_features,
     metrics_updated: row.updated,
-    captured_on: "2026-10-13",
+    captured_on: row.captured_on ?? "2026-10-13",
     database: "US",
     source_file: row.source_file,
   };
@@ -196,7 +246,7 @@ const queueColumns = [
   "source_file",
 ];
 
-const queueName = { ChatGPT: "chatgpt", Claude: "claude", Gemini: "gemini", Perplexity: "perplexity" };
+const queueName = { ChatGPT: "chatgpt", Claude: "claude", Gemini: "gemini", Perplexity: "perplexity", ...decemberQueues };
 const summary = { rawAuthorityRows: authorityRows.length, authorityQueues: {}, rawAlternativesRows: 0, alternativesTopics: 0 };
 
 for (const [category, rows] of authorityByCategory) {

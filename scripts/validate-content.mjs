@@ -5,7 +5,7 @@ import matter from 'gray-matter';
 const root = process.cwd();
 const directory = path.join(root, 'content/articles');
 const required = ['title', 'description', 'category', 'author', 'date', 'readingTime', 'featuredImage', 'tags', 'keyTakeaways', 'faqs'];
-const allowed = ['AI', 'AI News', 'ChatGPT', 'OpenAI', 'Google', 'Gemini', 'Claude', 'Perplexity', 'Cursor', 'GitHub', 'Programming', 'Python', 'WordPress', 'SEO', 'Automation', 'AI Tools', 'Alternatives', 'Shopify', 'Development', 'Coding', 'Microsoft', 'Apple'];
+const allowed = ['AI', 'AI News', 'ChatGPT', 'OpenAI', 'Google', 'Gemini', 'Claude', 'Perplexity', 'Cursor', 'GitHub', 'Programming', 'Python', 'WordPress', 'SEO', 'Automation', 'AI Tools', 'Alternatives', 'Shopify', 'Development', 'Coding', 'Microsoft', 'Apple', 'NVIDIA', 'n8n', 'NotebookLM', 'GitHub Copilot', 'AI Agents'];
 const files = fs.readdirSync(directory).filter((file) => file.endsWith('.md'));
 const articles = files.map((file) => {
   const raw = fs.readFileSync(path.join(directory, file), 'utf8');
