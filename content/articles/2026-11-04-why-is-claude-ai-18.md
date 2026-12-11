@@ -10,7 +10,7 @@ tags: ["Claude AI","age verification","Anthropic","AI safety"]
 keyTakeaways:
   - "Anthropic sets an 18+ requirement for its consumer Claude service as a company safety policy."
   - "Anthropic says younger users may face a higher risk of adverse effects from chatbot conversations, especially in sensitive situations."
-  - "If an account is flagged, Anthropic says users can verify age through Yoti using an accepted method and an official verification link."
+  - "If Claude asks you to prove your age, use the link in Anthropic’s email. It may send you to Yoti or Persona."
 faqs:
   - question: "Why is Claude AI 18+?"
     answer: "Anthropic says younger users are at a heightened risk of adverse effects from conversations with AI chatbots, so it sets an 18+ rule for its consumer Claude service."
@@ -19,7 +19,7 @@ faqs:
   - question: "Does Claude ask for ID at sign-up?"
     answer: "Users must confirm they are 18 or over. Anthropic may request further age verification if its systems detect signals that an account may belong to someone under 18."
   - question: "How does Claude verify age?"
-    answer: "Anthropic says it uses Yoti, which offers facial age estimation, ID verification, and a Digital ID option in supported locations."
+    answer: "Claude uses Yoti or Persona. Depending on what the verification page offers, you may be able to use a selfie, an identity document, or Yoti’s Digital ID app."
   - question: "Can someone under 18 use Claude through the API?"
     answer: "Developers building products for minors with Anthropic's API must follow additional guidelines. This is not permission for a minor to create a consumer Claude account."
   - question: "What should I do if Claude wrongly flags my age?"
@@ -32,6 +32,8 @@ Claude AI is 18+ because Anthropic sets an adult-only rule for its consumer serv
 Anthropic requires people to be 18 or older to use Claude as a consumer product. Users must confirm their age when creating an account. If Anthropic detects signals that an account may belong to someone under 18, it can disable access and ask the person to verify their age before the account is reinstated.
 
 Anthropic explains its reason in its [user wellbeing article](https://www.anthropic.com/news/protecting-well-being-of-users). The company says younger users may be at greater risk of adverse effects from chatbot conversations. Its [age assurance help page](https://support.claude.com/en/articles/15171100-age-assurance-on-claude) explains how confirmation and further checks work. The rule applies to the consumer Claude service, so it should not be confused with every way an organisation can use Anthropic technology.
+
+If you’re 18 or older and Claude has blocked your account, open the verification link in Anthropic’s official email. Try the options on that page, and contact Claude Support if the check fails.
 
 ## What the Question Really Means
 
@@ -57,11 +59,11 @@ This is the reason Anthropic gives for its policy. It is not a claim that every 
 
 ### What happens during age verification
 
-Anthropic says it may ask a person to verify their age if its systems detect signals that an account may belong to someone under 18. The company's help page says the verification link is sent through a notification email. The user can then use Yoti, a third-party age verification provider.
+Anthropic says it may ask a person to verify their age if its systems detect signals that an account may belong to someone under 18. The company's help page says the verification link is sent through a notification email. The link takes you to an age check with Yoti or Persona. If you pass, Anthropic says it will restore your account.
 
-Yoti offers several methods in supported locations. These include facial age estimation using a selfie, verification with an identity document such as a passport or driving licence, and a Digital ID option for people who already use the Yoti app. The available method can depend on the country and the documents Yoti supports.
+You may be able to start with a selfie so the provider can estimate your age. If that isn’t enough, it may ask for an ID. The documents it accepts depend on your country and provider. If you already use Yoti’s Digital ID app and the option appears, you can share proof that you’re over 18 through the app.
 
-Anthropic says Yoti deletes the selfie, document images, and personal data after the age check. Anthropic says it receives only a pass or fail result and does not process or store the verification image or ID document. Read the current [age assurance instructions](https://support.claude.com/en/articles/15171100-age-assurance-on-claude) before starting the process.
+Anthropic says the provider deletes the selfie, ID images, and biometric data after the check. Anthropic keeps the result and may record how you verified your age, but it says it doesn’t store the ID or selfie. Read the current [age assurance instructions](https://support.claude.com/en/articles/15171100-age-assurance-on-claude) before starting the process.
 
 ## Practical Steps
 
@@ -73,7 +75,7 @@ Use the official Claude website or app. Enter the correct date of birth and conf
 
 First, check that the message is genuine. Open the official Anthropic notification and follow the age verification link provided there. Do not upload a passport, driving licence, or selfie to a link sent by an unknown account or posted in a public forum. If you are unsure, open the official Claude Help Center yourself and contact support.
 
-Choose one of the methods shown by Yoti in your country. Make sure the image is clear if you use an ID document, and follow the instructions on the verification page. Do not send identity documents to the general chat box or attach them to a message unless official support specifically tells you to use a secure process.
+Choose one of the methods shown on your verification page. The options can vary by provider and country. Make sure the image is clear if you use an ID document, and follow the instructions on the verification page. Do not send identity documents to the general chat box or attach them to a message unless official support specifically tells you to use a secure process.
 
 ### If you believe the flag is wrong
 
@@ -99,7 +101,7 @@ Do not assume that a school, parent, or employer account automatically removes t
 
 ## Safety and Limitations
 
-Age verification involves personal information, so use only the provider and method named in an official Anthropic notice. Anthropic says Yoti handles the verification data and that Anthropic receives only the result. Read the latest privacy information from both services if you want to understand how the process works in your country.
+Only share your ID or selfie through the verification page linked in Anthropic’s official notice. If you’re unsure how your information will be handled, read the privacy notice for the provider shown on that page before you upload anything.
 
 The 18+ rule does not mean Claude is a substitute for professional help or a safe place to handle every personal crisis. Anthropic describes safeguards that can direct people toward human support, but an AI assistant can still misunderstand context. For urgent risk or mental health concerns, contact a trusted person or a qualified service in your area.
 
@@ -108,7 +110,7 @@ The 18+ rule does not mean Claude is a substitute for professional help or a saf
 - Anthropic sets an 18+ rule for the consumer Claude service.
 - The company says younger users may face greater risks from chatbot conversations.
 - A user must confirm their age at sign-up.
-- Yoti verification may be requested if an account is flagged.
+- If Claude flags an account, Anthropic’s email links to an age check with Yoti or Persona.
 - Use official support and do not try to bypass the rule.
 
 ## Related Reading
@@ -131,7 +133,7 @@ Users must confirm that they are 18 or older. Anthropic may request further veri
 
 ### How does Claude verify age?
 
-Anthropic says it uses Yoti. Available methods include facial age estimation, identity document checks, and a Digital ID option in supported locations. Follow the instructions shown for your country.
+Claude uses Yoti or Persona. Follow the link in Anthropic’s email to see the options available to you. Those may include a selfie for age estimation, an ID check, or Yoti’s Digital ID app.
 
 ### Can someone under 18 use Claude through the API?
 
