@@ -4,7 +4,7 @@ This is the source of truth for every Tech Updates article run. Read it with the
 
 ## Authorized triggers
 
-The recurring `Tech Updates Daily Publisher` is authorized to run unattended under `docs/AUTOMATION.md`. Each scheduled run publishes exactly one eligible unused topic from every valid Semrush queue plus exactly two verified AI News articles covering distinct events announced in the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`. With the current five queues, the complete batch is seven articles. The task must not create duplicate schedules, separate news branches, or backfill a missed date.
+The recurring `Tech Updates Daily Publisher` is authorized to run unattended under `docs/AUTOMATION.md`. Each scheduled run publishes exactly one eligible unused topic from every valid Semrush queue plus exactly two verified AI News articles covering distinct events announced in the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`. With the current ten queues, the complete batch is twelve articles. The task must not create duplicate schedules, separate news branches, or backfill a missed date.
 
 All other article work begins only when the repository owner supplies the editorial input in the current conversation. There is no automatic topic discovery outside the single authorized scheduled workflow, whose topic sources are the current Semrush queues and the two-article daily AI News extension.
 
@@ -49,7 +49,7 @@ When the owner explicitly invokes `docs/LAST_SEVEN_DAYS_NEWS_PUBLISHING.md`, fol
 
 When the owner explicitly invokes `docs/PROMPT_SEMRUSH_QUEUE_PUBLISHING.md`, the saved queues become the topic source for that one run.
 
-1. Enumerate every `.csv` file directly under `data/semrush/queues/` at preflight. Do not hard-code only the five queues that exist today.
+1. Enumerate every `.csv` file directly under `data/semrush/queues/` at preflight. Do not hard-code a fixed set of queues.
 2. Select exactly one eligible unused keyword from each queue after checking `data/semrush/used-keywords.csv` and the complete existing article library.
 3. The required article count equals the number of valid queue CSV files found at preflight. Do not take two topics from one queue to compensate for an exhausted, malformed, or ambiguous queue.
 4. Prefer the highest ranked current, relevant row that serves a distinct search intent. A high score does not override duplication, obsolescence, safety, source quality, or editorial usefulness.

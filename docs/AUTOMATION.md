@@ -35,7 +35,7 @@ Use the local checkout for repository instructions, queue and ledger reads, dupl
 
 Capture the Asia/Kolkata date and run timestamp once at preflight and use that immutable batch date for every filename, frontmatter date, ledger row, branch name, and report. If the run crosses midnight, do not rename the batch or abandon it. The finisher accepts a complete, correctly dated publisher branch for up to seven days after its batch date, provided that date is not already present on `main`. This is recovery of an already-started batch, not permission to create new backdated batches. If `main` already contains any article for the captured batch date, report that the batch already exists and do not duplicate it.
 
-Enumerate every `.csv` file directly under `data/semrush/queues/`. Select exactly one eligible unused keyword from each queue after checking the full used-keyword ledger and the complete existing article library. A future queue may introduce a new category; follow the repository's category-registration rules rather than hard-coding the five categories that exist today. Never fabricate a keyword, metric, source, quote, feature, price, or test result.
+Enumerate every `.csv` file directly under `data/semrush/queues/`. Select exactly one eligible unused keyword from each queue after checking the full used-keyword ledger and the complete existing article library. A future queue may introduce a new category; follow the repository's category-registration rules rather than hard-coding a fixed category list. Never fabricate a keyword, metric, source, quote, feature, price, or test result.
 
 In the same run, follow `docs/DAILY_AI_NEWS_PUBLISHING.md` and select exactly two distinct, verified AI stories whose material event or first official announcement occurred during the preceding 24 hours. Coverage may include any important AI company, model, tool, agent, automation, security or hacking event, research development, policy action, executive statement, or practical AI guide tied to a newly announced change. Both articles must use `category: AI News` and `contentType: news` so they appear on `/ai-news/`. They are additional to the Semrush queue articles and never create Semrush ledger rows.
 
@@ -43,7 +43,7 @@ Research every topic with at least two current authoritative sources. Follow `do
 
 URL routing is category-specific. Every article whose frontmatter uses `category: Alternatives` has the root-level canonical URL `/topic-slug/`; never publish or internally link it as `/articles/topic-slug/`. All other article categories keep `/articles/topic-slug/`. The production build generates permanent redirects from legacy `/articles/.../` Alternatives URLs to their root-level canonical URLs.
 
-The number of Semrush queue articles equals the number of valid queue CSV files found at preflight. The complete daily article count is that queue count plus two, and the image count is the same. With the current five queues, the complete batch is seven articles, seven images, and five ledger rows.
+The number of Semrush queue articles equals the number of valid queue CSV files found at preflight. The complete daily article count is that queue count plus two, and the image count is the same. With the current ten queues, the complete batch is twelve articles, twelve images, and ten ledger rows.
 
 ## GitHub publication flow
 

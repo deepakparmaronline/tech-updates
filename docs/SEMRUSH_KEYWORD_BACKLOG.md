@@ -4,7 +4,7 @@ This repository contains a durable, dated Semrush keyword inventory. The queues 
 
 For Reddit, owner-named alternatives, and last seven days news runs, follow their own topic-selection rules. Do not use Semrush rows to fill or replace those batches.
 
-## Snapshot provenance
+## October 13, 2026 snapshot provenance
 
 - Captured: October 13, 2026
 - Database: United States
@@ -33,6 +33,18 @@ All captured rows, including lower relevance semantic suggestions, are preserved
 
 Do not read every raw export during a normal queue run. They are the audit trail and the source for rebuilding queues with `npm run build:semrush-inventory` after a verified export is intentionally added.
 
+## December 11, 2026 question exports
+
+US Keyword Magic Tool, Questions, All Keywords, KD 0–49. The original CSV files retain all six exported fields and every returned row. No relevance or individual metric update date was supplied. Queues keep search volume above zero, apply topic-specific filters, and skip exact keywords already assigned to an authority queue. NVIDIA covers technology and product use. AI Agents covers software agents and agentic AI. GitHub Copilot includes editor-specific Copilot searches.
+
+| Seed | Exported rows |
+| --- | ---: |
+| NVIDIA | 1,381 |
+| n8n | 59 |
+| NotebookLM | 317 |
+| GitHub Copilot | 193 |
+| AI Agents | 671 |
+
 ## Current publishing queues
 
 Every `.csv` file directly under `data/semrush/queues/` is one publishing queue when the Semrush queue prompt is explicitly invoked. Discover this list from the filesystem at the start of every run. Never assume that only the files listed below exist.
@@ -44,6 +56,11 @@ Every `.csv` file directly under `data/semrush/queues/` is one publishing queue 
 | `data/semrush/queues/claude.csv` | Claude | 1,304 |
 | `data/semrush/queues/gemini.csv` | Gemini | 458 |
 | `data/semrush/queues/perplexity.csv` | Perplexity | 165 |
+| `data/semrush/queues/nvidia.csv` | NVIDIA | 550 |
+| `data/semrush/queues/n8n.csv` | n8n | 56 |
+| `data/semrush/queues/notebooklm.csv` | NotebookLM | 110 |
+| `data/semrush/queues/github-copilot.csv` | GitHub Copilot | 74 |
+| `data/semrush/queues/ai-agents.csv` | AI Agents | 348 |
 
 The table is documentation, not the queue discovery mechanism. Update it when a queue is added, removed, rebuilt, or its recorded count changes.
 
@@ -72,11 +89,11 @@ Before accepting a row:
 - inspect all existing article filenames, slugs, titles, descriptions, tags, and primary intent
 - reject exact duplicates and semantic cannibalization, even when the wording differs
 - confirm the topic is still current and can be supported by at least two authoritative sources
-- treat `volume`, `kd`, `cpc_usd`, and `priority_score` only as October 13, 2026 snapshot data unless a newer verified export is documented
+- treat `volume`, `kd`, `cpc_usd`, and `priority_score` as dated snapshot data from the source file listed on each row
 
 ## Queue to category mapping
 
-The current mappings are Alternatives, ChatGPT, Claude, Gemini, and Perplexity. For a future CSV:
+The table above lists the current mappings. For a future CSV:
 
 1. Use the nonempty `category` column when every eligible row uses the same category.
 2. If there is no category column, derive a readable category label from the filename stem.
