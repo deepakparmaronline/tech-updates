@@ -17,7 +17,7 @@ In queue mode, discover files from the directory instead of relying on a hard-co
 - `queues/claude.csv`: 1,304 ranked Claude questions
 - `queues/gemini.csv`: 458 ranked Gemini questions
 - `queues/perplexity.csv`: 165 ranked Perplexity questions
-- `queues/nvidia.csv`: 550 ranked NVIDIA questions
+- `queues/ai-media.csv`: 635 ranked AI Media questions
 - `queues/n8n.csv`: 56 ranked n8n questions
 - `queues/notebooklm.csv`: 110 ranked NotebookLM questions
 - `queues/github-copilot.csv`: 74 ranked GitHub Copilot questions
@@ -40,6 +40,6 @@ This list documents the current snapshot. The filesystem is authoritative during
 8. After the entire batch passes content validation, the production build, static page checks, and sitemap checks, append exactly one ledger row per queue article before the publication commit. Include the ledger with the same verified batch. Do not append rows for an incomplete or failing batch.
 9. Verify the master sitemap index and every relevant category sitemap.
 
-The original queues use the October 13, 2026 US snapshot. NVIDIA, n8n, NotebookLM, GitHub Copilot and AI Agents use the December 11, 2026 US Questions export with All Keywords and KD 0–49. Native CSVs omit relevance and metric update dates. These fields stay empty and the ranking uses volume and KD. Never fabricate or silently refresh metrics.
+The original queues use the October 13, 2026 US snapshot. AI Media, n8n, NotebookLM, GitHub Copilot and AI Agents use the December 11, 2026 US Questions export with All Keywords and KD 0–49. Native CSVs omit relevance and metric update dates. These fields stay empty and the ranking uses volume and KD. Never fabricate or silently refresh metrics.
 
 Run `npm run build:semrush-inventory` only after adding or correcting verified raw exports. The build may rewrite raw files only to remove exact duplicate keyword rows. It never resets the used keyword ledger.
