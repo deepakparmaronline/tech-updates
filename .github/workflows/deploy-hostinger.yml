@@ -18,8 +18,8 @@ concurrency:
 jobs:
   build-and-publish:
     # A merge made by the finisher may not trigger the normal push workflow
-    # when it uses GITHUB_TOKEN. Deploy after a successful finisher completion.
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    # when it uses GITHUB_TOKEN. Every finisher completion safely rebuilds the
+    # latest main branch; a failed finisher cannot put branch content on main.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
