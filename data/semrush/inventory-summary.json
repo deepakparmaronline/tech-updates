@@ -1,10 +1,15 @@
 {
-  "rawAuthorityRows": 3893,
+  "rawAuthorityRows": 6514,
   "authorityQueues": {
     "ChatGPT": 954,
     "Claude": 1304,
     "Gemini": 458,
-    "Perplexity": 165
+    "Perplexity": 165,
+    "NVIDIA": 550,
+    "n8n": 56,
+    "NotebookLM": 110,
+    "GitHub Copilot": 74,
+    "AI Agents": 348
   },
   "rawAlternativesRows": 6426,
   "alternativesTopics": 424
