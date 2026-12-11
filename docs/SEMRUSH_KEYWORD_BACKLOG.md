@@ -35,11 +35,11 @@ Do not read every raw export during a normal queue run. They are the audit trail
 
 ## December 11, 2026 question exports
 
-US Keyword Magic Tool, Questions, All Keywords, KD 0–49. The original CSV files retain all six exported fields and every returned row. No relevance or individual metric update date was supplied. Queues keep search volume above zero, apply topic-specific filters, and skip exact keywords already assigned to an authority queue. NVIDIA covers technology and product use. AI Agents covers software agents and agentic AI. GitHub Copilot includes editor-specific Copilot searches.
+US Keyword Magic Tool, Questions, All Keywords, KD 0–49. The original CSV files retain all six exported fields and every returned row. No relevance or individual metric update date was supplied. Queues keep search volume above zero, apply topic-specific filters, and skip exact keywords already assigned to an authority queue. AI Media selects practical image, video, music and audio creation or editing questions from the broad AI seed. AI Agents covers software agents and agentic AI. GitHub Copilot includes editor-specific Copilot searches.
 
 | Seed | Exported rows |
 | --- | ---: |
-| NVIDIA | 1,381 |
+| AI (source for AI Media) | 19,424 |
 | n8n | 59 |
 | NotebookLM | 317 |
 | GitHub Copilot | 193 |
@@ -56,7 +56,7 @@ Every `.csv` file directly under `data/semrush/queues/` is one publishing queue 
 | `data/semrush/queues/claude.csv` | Claude | 1,304 |
 | `data/semrush/queues/gemini.csv` | Gemini | 458 |
 | `data/semrush/queues/perplexity.csv` | Perplexity | 165 |
-| `data/semrush/queues/nvidia.csv` | NVIDIA | 550 |
+| `data/semrush/queues/ai-media.csv` | AI Media | 635 |
 | `data/semrush/queues/n8n.csv` | n8n | 56 |
 | `data/semrush/queues/notebooklm.csv` | NotebookLM | 110 |
 | `data/semrush/queues/github-copilot.csv` | GitHub Copilot | 74 |

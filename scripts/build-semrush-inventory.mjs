@@ -13,11 +13,11 @@ const authorityFiles = [
 ];
 
 const decemberQueues = {
-  NVIDIA: "nvidia",
   n8n: "n8n",
   NotebookLM: "notebooklm",
   "GitHub Copilot": "github-copilot",
   "AI Agents": "ai-agents",
+  "AI Media": "ai-media",
 };
 const decemberDate = "2026-12-11";
 
@@ -119,10 +119,11 @@ function authorityRelevant(category, keyword) {
     return /\bgemini\b/.test(value) && !astrologyNoise.test(value);
   }
   if (category === "Perplexity") return /\bperplexity\b/.test(value);
-  if (category === "NVIDIA") {
-    const technology = /\b(drivers?|gpus?|graphics|cards?|geforce|rtx|gtx|cuda|tensor\w*|jetson|blackwell|dlss|broadcast|g-sync|gsync|overlay|record\w*|replay|shield|app|panel|glcache|dxcache|containers?|chips?|chipsets?|linux|windows|physx|opencl|frame\w*|display|monitors?|gaming|games?|ai|certification)\b/;
-    const investment = /\b(stocks?|shares|dividends?|earnings?|invest\w*|buyback|valuation|market cap)\b/;
-    return /\bnvidia\b/.test(value) && technology.test(value) && !investment.test(value);
+  if (category === "AI Media") {
+    const media = /\b(images?|pictures?|photos?|photographs?|videos?|animations?|art|artwork|illustrations?|music|songs?|audio|voices?|voiceovers?)\b/;
+    const production = /\b(creat\w*|generat\w*|edit\w*|mak(?:e|es|ing|er)|made|produc\w*|turn|convert|animate|upscal\w*|enhanc\w*|remix\w*|tool[s]?|prompts?|using|use)\b/;
+    const excluded = /\b(nsfw|porn\w*|nudes?|naked|undress\w*|sex\w*|deepfakes?|nvidia|agents?|chatgpt|claude|gemini|perplexity|notebooklm|copilot|n8n)\b/;
+    return /\b(?:ai|artificial intelligence)\b/.test(value) && media.test(value) && production.test(value) && !excluded.test(value);
   }
   if (category === "n8n") return /\bn8n\b/.test(value);
   if (category === "NotebookLM") return /\bnotebook\s?lm\b/.test(value);
@@ -176,7 +177,8 @@ async function loadAndClean(file) {
 
 // Native exports omit relevance and metric update dates. Keep those fields empty.
 async function loadNativeQuestions([category, stem]) {
-  const file = `${stem}-questions-all-keywords-us-kd-0-49-${decemberDate}.csv`;
+  const seed = category === "AI Media" ? "ai" : stem;
+  const file = `${seed}-questions-all-keywords-us-kd-0-49-${decemberDate}.csv`;
   const rows = parseCsv(await fs.readFile(path.join(exportDir, file), "utf8"));
   return rows.map((row) => {
     if (!row.Keyword || !/^\d+$/.test(row["Keyword Difficulty"]) || !/^\d+$/.test(row.Volume)) {
