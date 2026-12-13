@@ -8,6 +8,12 @@ On December 13, 2026 the owner explicitly required the complete validated publis
 
 This authorization applies only to `deepakparmaronline/tech-updates` and `https://techupates.blog/`. Do not open, edit, schedule, test, or deploy other repositories or sites.
 
+## Published execution environment
+
+The private `tech-updates` environment is scoped to this repository. Use the checkout at `/workspace/tech-updates`. Prepend `/workspace/.tech-tools/node_modules/.bin` to `PATH` for Node 22 and set `npm_config_cache=/workspace/.npm-cache`.
+
+Do not automatically start a development server for publishing. Before preflight, fetch from `origin` and fast-forward local `main` to `origin/main`.
+
 ## Durable preflight
 
 Use a real writable checkout of this repository in a supported execution environment. An API-only file view or assembled source snapshot is not a Git checkout. Confirm the origin, preserve unrelated work, switch to `main`, fetch and fast-forward `origin/main`, and use Node.js 20.9 or newer; the repository's preferred version is Node 22.
