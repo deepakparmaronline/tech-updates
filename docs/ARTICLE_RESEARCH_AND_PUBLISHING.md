@@ -4,7 +4,7 @@ This is the source of truth for every Tech Updates article run. Read it with the
 
 ## Authorized triggers
 
-The recurring `Tech Updates Daily Publisher` is authorized to run unattended under `docs/AUTOMATION.md`. Each scheduled run publishes exactly one eligible unused topic from every valid Semrush queue plus exactly two verified AI News articles covering distinct events announced in the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`. With the current ten queues, the complete batch is twelve articles. The task must not create duplicate schedules, separate news branches, or backfill a missed date.
+The recurring `Tech Updates Daily Publisher` is authorized to run unattended under `docs/AUTOMATION.md`. Each scheduled run publishes exactly one eligible unused topic from every valid Semrush queue plus exactly two verified AI News articles covering distinct events announced in the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`. With the current ten queues, the complete batch is twelve articles. Following the owner's December 13, 2026 instruction, commit the complete validated batch directly to `main` and push `origin/main`; the existing Hostinger pipeline deploys automatically. Do not create a publishing branch, pull request, separate news commit, duplicate schedule, or new backdated batch.
 
 All other article work begins only when the repository owner supplies the editorial input in the current conversation. There is no automatic topic discovery outside the single authorized scheduled workflow, whose topic sources are the current Semrush queues and the two-article daily AI News extension.
 
@@ -39,7 +39,7 @@ A manual batch may contain Reddit-derived authority articles, requested alternat
 
 ### Scheduled daily AI news extension
 
-Only the existing recurring `Tech Updates Daily Publisher` may autonomously select the two daily AI News stories. Follow `docs/DAILY_AI_NEWS_PUBLISHING.md` exactly: use the preceding 24-hour window, choose exactly two distinct verified stories, assign both to `AI News`, set `contentType: news`, and include them in the same atomic branch batch as the Semrush queue articles. These two stories do not create Semrush ledger rows.
+Only the existing recurring `Tech Updates Daily Publisher` may autonomously select the two daily AI News stories. Follow `docs/DAILY_AI_NEWS_PUBLISHING.md` exactly: use the preceding 24-hour window, choose exactly two distinct verified stories, assign both to `AI News`, set `contentType: news`, and include them in the same atomic content commit on `main` as the Semrush queue articles. These two stories do not create Semrush ledger rows.
 
 ### Last seven days news workflow
 

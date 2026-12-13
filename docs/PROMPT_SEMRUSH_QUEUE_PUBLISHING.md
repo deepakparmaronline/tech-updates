@@ -131,7 +131,7 @@ Begin now and continue autonomously until the full batch is published and verifi
 
 ## Expected batch size today
 
-At the time this prompt was created, the queue directory contains five CSV files, so a successful run should publish five articles: one each for Alternatives, ChatGPT, Claude, Gemini, and Perplexity. This note is informational only. The agent must recount the files every time because a later queue file increases the required article count automatically.
+The current queue directory contains ten CSV files: Alternatives, ChatGPT, Claude, Gemini, Perplexity, AI Media, n8n, NotebookLM, GitHub Copilot, and AI Agents. This one-time manual queue prompt therefore currently requires ten articles. The authorized recurring `Tech Updates Daily Publisher` additionally publishes exactly two AI News articles under `docs/DAILY_AI_NEWS_PUBLISHING.md`, for twelve articles in its complete daily batch. This note is informational only: recount the queue files every time because the required queue article count follows the actual directory.
 
 ## GitHub-connected ChatGPT research handoff prompt
 

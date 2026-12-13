@@ -78,7 +78,7 @@ A normal article therefore requires no component or route change. Add the Markdo
 
 ## Publishing triggers and topic sources
 
-Tech Updates authorizes one recurring task named `Tech Updates Daily Publisher` under the durable rules in `docs/AUTOMATION.md`. That task is an explicit standing instruction from the repository owner and may run unattended. It must publish one eligible unused topic from every current Semrush queue plus exactly two distinct AI News articles about verified events from the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`, all in the same protected `daily-publisher-YYYY-MM-DD-standalone` branch flow. Do not create a second recurring publisher or a separate news branch.
+Tech Updates authorizes one recurring task named `Tech Updates Daily Publisher` under the durable rules in `docs/AUTOMATION.md`. That task is an explicit standing instruction from the repository owner and may run unattended. It must publish one eligible unused topic from every current Semrush queue plus exactly two distinct AI News articles about verified events from the preceding 24 hours under `docs/DAILY_AI_NEWS_PUBLISHING.md`, all in one complete, validated content commit pushed directly to `main`. This follows the owner's December 13, 2026 instruction and replaces the former daily publisher branch/finisher flow. Do not create a second recurring publisher, publishing branch, separate news commit, or pull request.
 
 Manual article runs still require the repository owner to supply the editorial input in the current conversation.
 
@@ -131,7 +131,7 @@ The static export is written to `out/`.
 
 ## Git and deployment
 
-Approved articles reach `main` either through an owner-triggered publication run or through the validated daily publisher branch flow in `docs/AUTOMATION.md`. GitHub Actions validates and builds the static export, then publishes the generated output to `hostinger-dist`. Hostinger deploys that branch to the production document root.
+Approved articles reach `main` through an owner-triggered publication run or the validated direct-to-`main` daily publisher flow in `docs/AUTOMATION.md`. GitHub Actions validates and builds the static export, then publishes the generated output to `hostinger-dist`. Hostinger deploys that branch to the production document root.
 
 Never manually place Next.js source files on Hostinger. Production needs the generated static files, including `index.html`, from `hostinger-dist`.
 
