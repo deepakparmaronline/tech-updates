@@ -14,7 +14,7 @@ svg{width:1em;height:1em;stroke-width:1.8}.surface{background:var(--surface)}.re
 .hero-card .visual-grid { background-size: cover; background-position: center }
 .hero-card .tag { color: #93c5fd }
 .dark .hero-card { background: #0f172a }
-#latest, #categories { scroll-margin-top: 72px }
+#latest { scroll-margin-top: 72px }
 .site-header nav { align-items: center }
 .site-header nav > a, .topics-menu summary {
   display: flex;
@@ -37,8 +37,8 @@ svg{width:1em;height:1em;stroke-width:1.8}.surface{background:var(--surface)}.re
   left: 50%;
   transform: translateX(-50%);
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  width: 360px;
+  grid-template-columns: repeat(3, 1fr);
+  width: 450px;
   max-height: calc(100dvh - 84px);
   overflow-y: auto;
   padding: 10px;
@@ -61,8 +61,11 @@ svg{width:1em;height:1em;stroke-width:1.8}.surface{background:var(--surface)}.re
   .site-header .brand { margin-right: auto }
   .site-header nav { order: 1; width: 100%; justify-content: space-between; gap: 0 }
   .topics-menu { position: static }
-  .topics-panel { top: 100%; width: min(360px, 100% - 24px); max-height: calc(100dvh - 108px) }
-  #latest, #categories { scroll-margin-top: 96px }
+  .topics-panel { top: 100%; width: min(450px, 100% - 24px); max-height: calc(100dvh - 108px) }
+  #latest { scroll-margin-top: 96px }
+}
+@media (max-width: 470px) {
+  .topics-panel { grid-template-columns: repeat(2, 1fr) }
 }
 @media (max-width: 360px) {
   .site-header nav { font-size: 13px }

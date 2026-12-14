@@ -17,7 +17,6 @@ export function SiteHeader() {
         <a href={getCategoryHref('AI News')}>AI News</a>
         <TopicsMenu>
           {topics.map(topic => <a key={topic} href={getCategoryHref(topic)}>{topic}</a>)}
-          <a href="/#categories">All categories</a>
         </TopicsMenu>
         <a href={getCategoryHref('Alternatives')}>Alternatives</a>
       </nav>
