@@ -26,6 +26,8 @@ npm run publisher:preflight
 
 Install locked dependencies with `npm ci` before the first validation or build. Confirm current research access, image creation and file saving, the ability to run the production build, Git push access, workflow visibility, and live-page access before expensive research. Diagnose and repair ordinary runtime, workspace, package, remote, and schema problems. Never fake a Git checkout, preflight, build, access check, or publication result.
 
+The terminal and the connected GitHub app authenticate separately. If `git push --dry-run origin main` cannot read a username or the CLI is signed out, check the connected app before stopping. Verify the repository name, push permission, current main commit and availability of blob, tree, commit and non-force ref updates. A public clone alone proves read access only. Use the authenticated route below without copying credentials or changing permissions. Never override branch protection or a denied write.
+
 At the beginning of every run, read these current files completely:
 
 1. `AGENTS.md`
@@ -82,7 +84,15 @@ Inspect the complete diff. The normal content manifest contains:
 - the same number of new matching images
 - one append-only change to `data/semrush/used-keywords.csv`
 
-With ten queues this is 25 changed paths: twelve articles, twelve images, and one ledger file. Stage only the intended files, create one normal atomic content commit directly on `main`, and push `origin main`. Confirm remote main contains the complete batch. Do not create a publishing branch, pull request, separate news commit, or partial main publication.
+With ten queues this is 25 changed paths: twelve articles, twelve images, and one ledger file. Stage only the intended files. Deliver one atomic commit directly to `main` using authenticated Git or the connected GitHub app. Choose one route before committing. Confirm remote main contains the complete batch. Do not create a publishing branch, pull request, separate news commit, or partial main publication.
+
+### Connected GitHub delivery
+
+1. Keep the real checkout and all local checks above. Confirm local HEAD, fetched `origin/main` and GitHub main agree. Record the parent commit, its tree and the validated staged tree from `git write-tree`.
+2. Read each intended path from the Git index. Upload its exact bytes with `create_blob` using base64 for binary files. Verify each blob ID against the index. Never print binary payloads or make individual file commits.
+3. Use `create_tree` with the parent's tree as the base and only the verified entries. Require the result to equal the staged tree. Use `create_commit` once with that tree and the verified main tip as its sole parent.
+4. Use `update_ref` for `main` with `expected_sha` set to that parent and `force=false`. This is the only step that changes the branch. On a conflict or uncertain response, read main first. If the commit already landed, verify it without publishing again. Otherwise fetch, reconcile and rerun affected checks before retrying.
+5. Fetch the published commit and verify its parent, full tree and changed paths. Fast-forward the clean checkout after preserving any local changes. Report the actual delivery method and monitor the same push workflows and live URLs below.
 
 The owner authorizes minimal, non-destructive repairs to actual blocking repository, validator, build, Git, and workflow problems. Diagnose the cause, make the smallest necessary fix, test it, and continue. Keep any necessary technical repair in a separate verified normal main commit before the content commit, then revalidate the complete batch. Do not redesign the site, weaken validation, alter unrelated content, or hide unrelated changes in a publishing commit.
 
