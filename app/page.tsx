@@ -1,3 +1,4 @@
+import { FeaturedImage } from '@/components/featured-image';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { ArticleCard } from '@/components/article-card';
 import { Newsletter } from '@/components/site-footer';
@@ -12,12 +13,16 @@ export default function Home() {
   <section className="hero shell"><div><p className="eyebrow"><Sparkles/> Real tech problems. Real solutions.</p><h1>Make sense of the tech conversations shaping today.</h1><p className="lede">Clear, practical reporting on AI, search, code, and automation—built from the questions real people are asking.</p><a className="primary-button" href="#latest">Read today&apos;s updates <ArrowRight/></a></div>
     {latest && (
       <a className="hero-card" href={getArticleHref(latest)}>
-        <div className="visual-grid" style={{backgroundImage: `linear-gradient(135deg,rgba(37,99,235,.4),rgba(15,23,42,.72)),url(${latest.featuredImage})`}}>
-          <span>01</span>
-          <em><time dateTime={latest.date}>{formatDate(latest.date)}</time></em>
-        </div>
+        {latest.featuredImageAlt ? (
+          <FeaturedImage article={latest} placement="hero" />
+        ) : (
+          <div className="visual-grid" style={{backgroundImage: `linear-gradient(135deg,rgba(37,99,235,.4),rgba(15,23,42,.72)),url(${latest.featuredImage})`}}>
+            <span>01</span>
+            <em><time dateTime={latest.date}>{formatDate(latest.date)}</time></em>
+          </div>
+        )}
         <div className="hero-card-copy">
-          <span className="tag">Latest · {latest.category}</span>
+          <span className="tag">Latest · {latest.category}{latest.featuredImageAlt && <> · <time dateTime={latest.date}>{formatDate(latest.date)}</time></>}</span>
           <h2>{latest.title}</h2>
           <p>{latest.description}</p>
         </div>

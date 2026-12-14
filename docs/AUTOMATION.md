@@ -57,6 +57,17 @@ Use at least two current authoritative sources per article, opened and read. Ver
 
 Public URLs remain date-free. Alternatives use `/topic-slug/`; every other article uses `/articles/topic-slug/`. The AI News archive is `/ai-news/`. Use the existing routing helpers and preserve the site design, unrelated articles, and existing assets.
 
+## Featured images for every new article
+
+Starting December 15, 2026, apply this to every guide, Alternatives article and both AI News stories. Check that AI image generation and file saving are available in the scheduled run. Generate each original image with the built-in image generator while preparing its article. Do not add a second task or a paid API. If generation fails, retry transient failures with bounded backoff, keep completed work and report a persistent blocker. Never substitute a placeholder, reused image or SVG.
+
+Use the approved NotebookLM Audio Guide cover as the style reference. Give each topic a different relevant subject and composition. Use a realistic, uncluttered 16:9 photo in natural light. Include only a short, exact English headline and one brief subline in high contrast type over quiet space with safe margins. Avoid decorative graphics, icons, emojis, fake screens, logos, neon and watermarks. Use an illustrative object or setting for news, never a fabricated photo of an event.
+
+1. Inspect the generated result and correct any misspelled text or visual artifacts before saving. Run `npm run image:prepare -- "/path/to/generated.png" article-slug` with the actual image and slug. This converts the result to a single 1600 × 900 WebP and refuses to overwrite a file. On resume verify the existing master before reusing it for that same article.
+2. In the Markdown frontmatter set `featuredImage` to the printed public path and `featuredImageAlt` to a concise, quoted description including the headline, subline and relevant visual context. Verify the saved image is readable at phone size and no caption was clipped. Record the image and alt text in the run manifest. Finish this before starting the next article.
+3. Commit only the master under `public/images/` for each article. The build creates 480, 800 and 1200 pixel widths under `out/images/responsive/<width>/`. Never commit those generated sizes to main.
+4. In the export and on the live site, confirm each article has an actual image with the expected alt text, master URL and responsive sources. Check the files load, preserve the 16:9 ratio and match the article. Verify the homepage and relevant cards do not cover the headline with extra text. Repair and retest ordinary errors before reporting success.
+
 ## Durable preparation and validation
 
 Finish and save each researched article and image before moving to the next. Keep a run manifest and source notes with selected queue rows, event timestamps, intended slugs, and completed stages in durable supported work storage. Do not depend on temporary files or chat context surviving a future run. Draft checkpoints must not become partial publication commits.

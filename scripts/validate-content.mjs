@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { createHash } from 'node:crypto';
+import sharp from 'sharp';
 
 const root = process.cwd();
 const directory = path.join(root, 'content/articles');
@@ -16,6 +18,7 @@ const articles = files.map((file) => {
 const articlesBySlug = new Map(articles.map((article) => [article.slug, article]));
 const reservedRootSlugs = new Set(['about', 'ai-news', 'articles', 'category', 'contact', 'editorial-policy', 'privacy', 'search', 'sitemap.xml', 'sitemaps']);
 const errors = [];
+const seenImages = new Map();
 
 for (const { file, slug, data, content } of articles) {
   for (const key of required) {
@@ -28,6 +31,40 @@ for (const { file, slug, data, content } of articles) {
   const dateValue = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(dateValue)) errors.push(`${file}: date must be YYYY-MM-DD`);
   if (!/^\/images\//.test(data.featuredImage || '') || !fs.existsSync(path.join(root, 'public', data.featuredImage || ''))) errors.push(`${file}: featured image is missing`);
+  // Older articles retain their original assets. A retrofit opts in via alt text.
+  const needsCover = dateValue >= '2026-12-15' || file.slice(0, 10) >= '2026-12-15' || data.featuredImageAlt !== undefined;
+  const image = data.featuredImage;
+  if (needsCover) {
+    if (typeof data.featuredImageAlt !== 'string' || !data.featuredImageAlt.trim()) {
+      errors.push(`${file}: missing featuredImageAlt`);
+    }
+    if (typeof image !== 'string' || !/^\/images\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/.test(image)) {
+      errors.push(`${file}: expected a lowercase WebP cover in /images/`);
+      continue;
+    }
+  }
+  if (typeof image === 'string' && /^\/images\/[a-z0-9-]+\.webp$/.test(image)) {
+    try {
+      const bytes = fs.readFileSync(path.join(root, 'public', image));
+      const hash = createHash('sha256').update(bytes).digest('hex');
+      const previous = seenImages.get(hash);
+      if (previous && (needsCover || previous.needsCover)) {
+        errors.push(`${file}: featured image duplicates ${previous.file}`);
+      }
+      seenImages.set(hash, { file, needsCover });
+      if (needsCover) {
+        const photo = sharp(bytes);
+        const { format, width, height, pages } = await photo.metadata();
+        if (format !== 'webp' || width !== 1600 || height !== 900 || pages > 1) {
+          errors.push(`${file}: expected a single 1600x900 WebP`);
+        } else {
+          await photo.resize(16).raw().toBuffer(); // Reject unreadable image data.
+        }
+      }
+    } catch (error) {
+      errors.push(`${file}: unreadable featured image (${error.message})`);
+    }
+  }
   const words = content.replace(/[#*\`>\[\]()_-]/g, ' ').split(/\s+/).filter(Boolean).length;
   const minimumWords = dateValue >= '2026-10-05' ? 1200 : 700;
   if (words < minimumWords) errors.push(`${file}: body has ${words} words; minimum is ${minimumWords}`);

@@ -105,7 +105,7 @@ The manual topic-selection and category rules are defined in `docs/ARTICLE_RESEA
 
 ## Images
 
-Each article needs a distinct 16:9 editorial image. Use a descriptive lowercase filename, optimize it for the web, avoid watermarks and fake interfaces, and ensure the image does not make unsupported claims. Do not overwrite or reuse an unrelated existing image.
+Each article needs a distinct 16:9 editorial image. For articles dated December 15, 2026 onward, follow the featured image instructions in `docs/AUTOMATION.md`. The validator requires a unique 1600 × 900 WebP and descriptive `featuredImageAlt` alongside `featuredImage`. Use a descriptive lowercase filename, optimize it for the web, avoid watermarks and fake interfaces, and ensure the image does not make unsupported claims. Do not overwrite or reuse an unrelated existing image.
 
 ## Commands
 

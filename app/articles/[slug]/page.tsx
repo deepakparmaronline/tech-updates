@@ -14,12 +14,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article || isAlternativeArticle(article)) return {};
+  const image = { url: article.featuredImage, alt: article.featuredImageAlt || article.title };
   return {
     title: article.title,
     description: article.description,
     alternates: { canonical: getArticleHref(article) },
-    openGraph: { type: 'article', title: article.title, description: article.description, publishedTime: article.date, images: [article.featuredImage] },
-    twitter: { card: 'summary_large_image', title: article.title, description: article.description, images: [article.featuredImage] },
+    openGraph: { type: 'article', title: article.title, description: article.description, publishedTime: article.date, images: [image] },
+    twitter: { card: 'summary_large_image', title: article.title, description: article.description, images: [image] },
   };
 }
 

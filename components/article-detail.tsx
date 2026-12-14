@@ -1,3 +1,4 @@
+import { FeaturedImage } from './featured-image';
 import { ArticleCard } from '@/components/article-card';
 import { MobileToc, ReadingProgress, ShareButtons } from '@/components/article-tools';
 import { Newsletter } from '@/components/site-footer';
@@ -55,7 +56,7 @@ export function ArticleDetail({ article }: { article: Article }) {
           <p>{article.description}</p>
           <div className="byline"><strong>{article.author}</strong><span>{formatDate(article.date)}</span><span>{article.readingTime} read</span></div>
         </header>
-        <div className="article-image" style={{ backgroundImage: `linear-gradient(135deg,rgba(37,99,235,.15),rgba(15,23,42,.28)),url(${article.featuredImage})` }} role="img" aria-label={article.title} />
+        <FeaturedImage article={article} placement="article" />
         <section className="key-takeaways"><span>Key takeaways</span><ul>{article.keyTakeaways.map((takeaway) => <li key={takeaway}>{takeaway}</li>)}</ul></section>
         <MobileToc headings={article.headings} />
         <div className="article-grid">

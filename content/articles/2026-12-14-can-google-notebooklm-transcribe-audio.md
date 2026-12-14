@@ -5,7 +5,8 @@ category: "NotebookLM"
 author: "Tech Updates"
 date: "2026-12-14"
 readingTime: "7 min read"
-featuredImage: "/images/can-google-notebooklm-transcribe-audio.svg"
+featuredImage: "/images/can-google-notebooklm-transcribe-audio.webp"
+featuredImageAlt: "NotebookLM Audio Guide: From recording to transcript. Black headphones beside a notebook."
 tags: ["Transcription","Audio files","Research"]
 keyTakeaways: ["Add a recording as a source to turn speech into searchable text.","Check names, numbers and decisions against the original audio.","Use Audio Overviews for listening and the source transcript for research."]
 faqs: [{"question":"Can I upload a phone voice memo?","answer":"Yes, if the exported file uses a supported format such as M4A. Play the saved copy first to check that it contains the complete conversation."},{"question":"Does it support Hindi recordings?","answer":"Google includes Hindi in its audio import list. Check names and passages where speakers switch languages, particularly when the words sound similar."},{"question":"Can I transcribe music without speech?","answer":"Google says audio without speech is unsupported. For a talk with a musical introduction, try importing a copy containing the spoken section."},{"question":"Will it identify everyone in a meeting?","answer":"Treat speaker names as details to verify. Cross talk, similar voices and introductions outside the recording can make reliable attribution difficult."},{"question":"Can it create subtitles for a video?","answer":"A text source is useful for editing words. If you need timed captions, check that your chosen subtitle tool provides synchronized timings and the required export format."},{"question":"What is the quickest accuracy check?","answer":"Pick a name, a number and a decision from different parts of the recording. Compare each with the audio before relying on a longer summary."}]
