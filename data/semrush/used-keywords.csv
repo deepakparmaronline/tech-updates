@@ -179,3 +179,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-02,how-to-use-claude-with-openscad-in-vs-code,Claude,,how to use vs code openscad claude,data/semrush/queues/claude.csv
 2026-12-02,google-assistant-vs-gemini-which-is-better,Gemini,,which is better google assistant or gemini,data/semrush/queues/gemini.csv
 2026-12-02,perplexity-ai-voice-styles-in-comet,Perplexity,,what are the different voice styles available in perplexity ai,data/semrush/queues/perplexity.csv
+2026-12-14,what-are-ai-seo-agents,AI Agents,,what are ai seo agents,data/semrush/queues/ai-agents.csv
+2026-12-14,how-to-make-nostalgic-ai-videos,AI Media,,how to make the nostalgic ai videos,data/semrush/queues/ai-media.csv
+2026-12-14,windows-alternatives,Alternatives,windows,windows alternative,data/semrush/queues/alternatives.csv
+2026-12-14,how-to-delete-images-from-chatgpt-library,ChatGPT,,how to delete images from chatgpt library,data/semrush/queues/chatgpt.csv
+2026-12-14,how-to-uninstall-claude-code,Claude,,how to uninstall claude code,data/semrush/queues/claude.csv
+2026-12-14,does-gemini-ai-have-a-limit,Gemini,,does gemini ai have a limit,data/semrush/queues/gemini.csv
+2026-12-14,what-is-github-copilot,GitHub Copilot,,what is github copilot,data/semrush/queues/github-copilot.csv
+2026-12-14,is-n8n-free,n8n,,is n8n free,data/semrush/queues/n8n.csv
+2026-12-14,can-google-notebooklm-transcribe-audio,NotebookLM,,can google notebooklm transcribe audio,data/semrush/queues/notebooklm.csv
+2026-12-14,how-to-use-perplexity-ai-assistant,Perplexity,,how to use perplexity ai assistant,data/semrush/queues/perplexity.csv
