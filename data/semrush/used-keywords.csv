@@ -189,3 +189,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-14,is-n8n-free,n8n,,is n8n free,data/semrush/queues/n8n.csv
 2026-12-14,can-google-notebooklm-transcribe-audio,NotebookLM,,can google notebooklm transcribe audio,data/semrush/queues/notebooklm.csv
 2026-12-14,how-to-use-perplexity-ai-assistant,Perplexity,,how to use perplexity ai assistant,data/semrush/queues/perplexity.csv
+2026-12-15,ai-agent-deployment-cost,AI Agents,,what does ai agent deployment cost,data/semrush/queues/ai-agents.csv
+2026-12-15,ai-funny-videos-from-text-prompts,AI Media,,which ai does videos based on prompts for funny videos,data/semrush/queues/ai-media.csv
+2026-12-15,spark-mail-alternatives,Alternatives,spark,spark alternative,data/semrush/queues/alternatives.csv
+2026-12-15,cant-edit-previous-chatgpt-message,ChatGPT,,can't change previos chatgpt,data/semrush/queues/chatgpt.csv
+2026-12-15,is-claude-max-worth-it,Claude,,is claude max worth it,data/semrush/queues/claude.csv
+2026-12-15,stop-gemini-repeating-text,Gemini,,how to stop gemini from repeating text,data/semrush/queues/gemini.csv
+2026-12-15,github-copilot-free-for-students,GitHub Copilot,,is github copilot free for students,data/semrush/queues/github-copilot.csv
+2026-12-15,install-n8n-locally,n8n,,how to install n8n locally,data/semrush/queues/n8n.csv
+2026-12-15,is-notebooklm-down,NotebookLM,,is notebooklm down,data/semrush/queues/notebooklm.csv
+2026-12-15,get-traffic-from-perplexity-ai,Perplexity,,how to get traffic from perplexity ai,data/semrush/queues/perplexity.csv
