@@ -199,3 +199,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-15,install-n8n-locally,n8n,,how to install n8n locally,data/semrush/queues/n8n.csv
 2026-12-15,is-notebooklm-down,NotebookLM,,is notebooklm down,data/semrush/queues/notebooklm.csv
 2026-12-15,get-traffic-from-perplexity-ai,Perplexity,,how to get traffic from perplexity ai,data/semrush/queues/perplexity.csv
+2026-12-16,connect-cms-to-ai-agent-workflow,AI Agents,,how to connect a cms to an ai agent workflow,data/semrush/queues/ai-agents.csv
+2026-12-16,free-ai-voice-over-generator,AI Media,,is there a free ai voice over generator,data/semrush/queues/ai-media.csv
+2026-12-16,kapwing-alternatives,Alternatives,kapwing,kapwing alternatives,data/semrush/queues/alternatives.csv
+2026-12-16,where-are-chatgpt-settings,ChatGPT,,where are chat gpt settings,data/semrush/queues/chatgpt.csv
+2026-12-16,claude-code-plan-mode,Claude,,what is plan mode in claude code,data/semrush/queues/claude.csv
+2026-12-16,can-gemini-make-gifs,Gemini,,can gemini make gifs,data/semrush/queues/gemini.csv
+2026-12-16,is-github-copilot-down,GitHub Copilot,,is github copilot down,data/semrush/queues/github-copilot.csv
+2026-12-16,disable-branch-n8n-workflow,n8n,,can swimlanes or other braches be disabled in n8n pipeline,data/semrush/queues/n8n.csv
+2026-12-16,is-notebooklm-free,NotebookLM,,is notebooklm free,data/semrush/queues/notebooklm.csv
+2026-12-16,perplexity-pro-usage-limits,Perplexity,,does perplexity pro have a limit,data/semrush/queues/perplexity.csv
