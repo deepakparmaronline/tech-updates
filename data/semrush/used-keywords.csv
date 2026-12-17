@@ -209,3 +209,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-16,disable-branch-n8n-workflow,n8n,,can swimlanes or other braches be disabled in n8n pipeline,data/semrush/queues/n8n.csv
 2026-12-16,is-notebooklm-free,NotebookLM,,is notebooklm free,data/semrush/queues/notebooklm.csv
 2026-12-16,perplexity-pro-usage-limits,Perplexity,,does perplexity pro have a limit,data/semrush/queues/perplexity.csv
+2026-12-17,sovereign-ai-agent-performance,AI Agents,,how to improve ai agent performance in sovereign multi-agent systems,data/semrush/queues/ai-agents.csv
+2026-12-17,what-is-a-checkpoint-in-ai-image-generation,AI Media,,what is a checkpoint in ai image generation,data/semrush/queues/ai-media.csv
+2026-12-17,redis-alternatives,Alternatives,redis,alternatives to redis,data/semrush/queues/alternatives.csv
+2026-12-17,how-to-downgrade-chatgpt,ChatGPT,,how to downgrade chatgpt,data/semrush/queues/chatgpt.csv
+2026-12-17,how-to-add-claude-to-google-sheets,Claude,,how to add claude to google sheets,data/semrush/queues/claude.csv
+2026-12-17,turn-off-gemini-on-samsung,Gemini,,how to turn off gemini on samsung phone,data/semrush/queues/gemini.csv
+2026-12-17,cancel-github-copilot-subscription,GitHub Copilot,,how to cancel github copilot subscription,data/semrush/queues/github-copilot.csv
+2026-12-17,is-n8n-down,n8n,,is n8n down,data/semrush/queues/n8n.csv
+2026-12-17,what-does-notebooklm-do,NotebookLM,,what does notebook lm do,data/semrush/queues/notebooklm.csv
+2026-12-17,perplexity-pro-student-price,Perplexity,,how much is perplexity pro for students,data/semrush/queues/perplexity.csv
