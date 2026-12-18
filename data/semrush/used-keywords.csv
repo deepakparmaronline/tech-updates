@@ -219,3 +219,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-17,is-n8n-down,n8n,,is n8n down,data/semrush/queues/n8n.csv
 2026-12-17,what-does-notebooklm-do,NotebookLM,,what does notebook lm do,data/semrush/queues/notebooklm.csv
 2026-12-17,perplexity-pro-student-price,Perplexity,,how much is perplexity pro for students,data/semrush/queues/perplexity.csv
+2026-12-18,what-is-an-ai-agent,AI Agents,,what is an agent in ai,data/semrush/queues/ai-agents.csv
+2026-12-18,how-to-make-ai-music-for-free,AI Media,,how to make ai music for free,data/semrush/queues/ai-media.csv
+2026-12-18,npm-alternatives,Alternatives,npm,alternatives to npm,data/semrush/queues/alternatives.csv
+2026-12-18,use-chatgpt-without-an-account,ChatGPT,,can you use chatgpt without an account,data/semrush/queues/chatgpt.csv
+2026-12-18,add-claude-to-excel,Claude,,how to add claude to excel,data/semrush/queues/claude.csv
+2026-12-18,is-gemini-api-free,Gemini,,is gemini api free,data/semrush/queues/gemini.csv
+2026-12-18,what-model-does-github-copilot-use,GitHub Copilot,,what model does github copilot use,data/semrush/queues/github-copilot.csv
+2026-12-18,connect-servicenow-to-n8n,n8n,,how to connect servicenow to n8n,data/semrush/queues/n8n.csv
+2026-12-18,connect-notebooklm-to-gemini,NotebookLM,,how to connect notebooklm to gemini,data/semrush/queues/notebooklm.csv
+2026-12-18,how-to-use-perplexity-spaces,Perplexity,,how to use perplexity spaces,data/semrush/queues/perplexity.csv
