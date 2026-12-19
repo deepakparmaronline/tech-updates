@@ -229,3 +229,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-18,connect-servicenow-to-n8n,n8n,,how to connect servicenow to n8n,data/semrush/queues/n8n.csv
 2026-12-18,connect-notebooklm-to-gemini,NotebookLM,,how to connect notebooklm to gemini,data/semrush/queues/notebooklm.csv
 2026-12-18,how-to-use-perplexity-spaces,Perplexity,,how to use perplexity spaces,data/semrush/queues/perplexity.csv
+2026-12-19,build-an-ai-agent-in-python,AI Agents,,how to build an ai agent,data/semrush/queues/ai-agents.csv
+2026-12-19,ai-editing-vs-traditional-photo-editing,AI Media,,how does ai image editing differ from traditional editing tools,data/semrush/queues/ai-media.csv
+2026-12-19,websocket-alternatives,Alternatives,websocket,alternatives to websocket,data/semrush/queues/alternatives.csv
+2026-12-19,can-chatgpt-reverse-image-search,ChatGPT,,can chatgpt reverse image search,data/semrush/queues/chatgpt.csv
+2026-12-19,make-powerpoint-slides-with-claude,Claude,,can claude make powerpoints,data/semrush/queues/claude.csv
+2026-12-19,verify-gemini-student-status,Gemini,,how to verify gemini student account,data/semrush/queues/gemini.csv
+2026-12-19,github-copilot-vs-microsoft-copilot,GitHub Copilot,,is github copilot the same as microsoft copilot,data/semrush/queues/github-copilot.csv
+2026-12-19,add-openai-api-key-to-n8n,n8n,,how to add openai api key to n8n node,data/semrush/queues/n8n.csv
+2026-12-19,how-to-study-with-notebooklm,NotebookLM,,how to use notebooklm to study,data/semrush/queues/notebooklm.csv
+2026-12-19,is-perplexity-comet-safe,Perplexity,,is perplexity comet ai safe,data/semrush/queues/perplexity.csv
