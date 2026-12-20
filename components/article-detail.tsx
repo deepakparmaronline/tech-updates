@@ -1,3 +1,5 @@
+import { AuthorBio } from './author-bio';
+import { getAuthorSchema, SITE_AUTHOR } from '@/lib/author';
 import { FeaturedImage } from './featured-image';
 import { ArticleCard } from '@/components/article-card';
 import { MobileToc, ReadingProgress, ShareButtons } from '@/components/article-tools';
@@ -14,13 +16,15 @@ export function ArticleDetail({ article }: { article: Article }) {
   const base = process.env.NEXT_PUBLIC_SITE_URL || 'https://techupates.blog';
   const categoryHref = getCategoryHref(article.category);
   const articleHref = getArticleHref(article);
+  const readingTime = article.readingTime.replace(/\s+read$/i, '').trim();
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
     headline: article.title,
     description: article.description,
     datePublished: article.date,
-    author: { '@type': 'Organization', name: article.author },
+    author: getAuthorSchema(),
+    publisher: { '@type': 'Organization', name: 'Tech Updates', url: base },
     image: `${base}${article.featuredImage}`,
     mainEntityOfPage: `${base}${articleHref}`,
   };
@@ -54,7 +58,12 @@ export function ArticleDetail({ article }: { article: Article }) {
           <span className="tag">{article.category}</span>
           <h1>{article.title}</h1>
           <p>{article.description}</p>
-          <div className="byline"><strong>{article.author}</strong><span>{formatDate(article.date)}</span><span>{article.readingTime} read</span></div>
+          <div className="byline">
+            <time dateTime={article.date}>{formatDate(article.date)}</time>
+            <span>{readingTime} read</span>
+            <span>By <a href={SITE_AUTHOR.href} rel="author">{article.author}</a></span>
+            <a href={SITE_AUTHOR.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </header>
         <FeaturedImage article={article} placement="article" />
         <section className="key-takeaways"><span>Key takeaways</span><ul>{article.keyTakeaways.map((takeaway) => <li key={takeaway}>{takeaway}</li>)}</ul></section>
@@ -64,6 +73,7 @@ export function ArticleDetail({ article }: { article: Article }) {
           <aside className="toc"><span>On this page</span>{article.headings.map((heading) => <a key={heading.id} href={`#${heading.id}`}>{heading.text}</a>)}</aside>
           <section className="prose" dangerouslySetInnerHTML={{ __html: article.html }} />
         </div>
+        <AuthorBio />
         <section className="related">
           <div className="section-heading"><div><p className="eyebrow">Keep reading</p><h2>Related articles</h2></div></div>
           <div className="story-grid">{related.map((item, relatedIndex) => <ArticleCard key={item.slug} article={item} index={relatedIndex} />)}</div>

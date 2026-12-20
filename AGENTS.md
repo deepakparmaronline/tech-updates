@@ -69,7 +69,7 @@ A normal article therefore requires no component or route change. Add the Markdo
 - Required metadata includes `title`, `description`, `category`, `author`, `date`, `readingTime`, `featuredImage`, `tags`, at least three `keyTakeaways`, and at least six `faqs` for structured data.
 - Articles created through the daily AI news extension or the last seven days news workflow must also set `contentType: news`.
 - The article body must contain its FAQ section; the page template must not render a second FAQ section.
-- Use `author: Tech Updates` unless the repository owner explicitly adds another author.
+- Use `author: Deepak Parmar` for every article. `lib/author.ts` is the shared author profile and `lib/articles.ts` normalizes old and new articles to Deepak Parmar. Keep the linked byline, LinkedIn link, closing author bio, Person author schema, and `/author/deepak-parmar/` profile page consistent. Tech Updates remains the publisher organization.
 - The featured image must exist under `public/images/` and the frontmatter path must start with `/images/`.
 - The article must be at least 1,200 original words; 1,500–2,000 words is the normal target.
 - Required headings and writing rules are defined in `docs/CONTENT_STYLE.md`. Articles dated October 14, 2026 or later use the applicable question, alternatives, or news template in that guide.

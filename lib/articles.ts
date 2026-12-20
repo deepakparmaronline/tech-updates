@@ -1,3 +1,4 @@
+import { SITE_AUTHOR } from '@/lib/author';
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
@@ -18,7 +19,7 @@ export function getAllArticles(): Article[] {
     const headings = [...content.matchAll(/^## (.+)$/gm)].filter((m) => m[1] !== 'FAQ').map((m) => ({ text: m[1].trim(), id: slugify(m[1]) }));
     const renderer = new marked.Renderer();
     renderer.heading = ({ text, depth }) => `<h${depth} id="${slugify(text)}">${text}</h${depth}>`;
-    return { slug: file.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, ''), title: data.title, description: data.description, category: data.category, author: data.author || 'Tech Updates', date: data.date instanceof Date ? data.date.toISOString().slice(0,10) : String(data.date), readingTime: data.readingTime, featuredImage: data.featuredImage, featuredImageAlt: data.featuredImageAlt, tags: data.tags || [], featured: Boolean(data.featured), keyTakeaways: data.keyTakeaways || [], faqs: data.faqs || [], content, html: marked.parse(content, { renderer }) as string, headings };
+    return { slug: file.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, ''), title: data.title, description: data.description, category: data.category, author: SITE_AUTHOR.name, date: data.date instanceof Date ? data.date.toISOString().slice(0,10) : String(data.date), readingTime: data.readingTime, featuredImage: data.featuredImage, featuredImageAlt: data.featuredImageAlt, tags: data.tags || [], featured: Boolean(data.featured), keyTakeaways: data.keyTakeaways || [], faqs: data.faqs || [], content, html: marked.parse(content, { renderer }) as string, headings };
   }).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 export const getArticle = (slug: string) => getAllArticles().find((article) => article.slug === slug);

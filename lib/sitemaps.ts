@@ -1,4 +1,5 @@
 import { getAllArticles, getCategories, getCategoryHref } from '@/lib/articles';
+import { SITE_AUTHOR } from '@/lib/author';
 import { getArticleHref } from '@/lib/article-routes';
 
 const XML_HEADER = '<?xml version="1.0" encoding="UTF-8"?>';
@@ -32,7 +33,7 @@ export function buildSitemap() {
     urls.set(`${base}${getCategoryHref(category)}`, articles.find((article) => article.category === category)?.date);
   }
 
-  const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/'];
+  const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/', SITE_AUTHOR.href];
   paths.forEach((pathname, index) => {
     urls.set(`${base}${pathname}`, index === 0 ? articles[0]?.date : undefined);
   });
