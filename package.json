@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "npm run validate:content && next build && node scripts/generate-hosting-redirects.mjs && node scripts/featured-images.mjs build",
+    "build": "npm run validate:content && next build && node scripts/generate-hosting-redirects.mjs && node scripts/featured-images.mjs build && node scripts/validate-authors.mjs",
     "image:prepare": "node scripts/featured-images.mjs prepare",
     "start": "next start",
     "validate:content": "node scripts/validate-content.mjs",

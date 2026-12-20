@@ -19,7 +19,7 @@ Do not use AI clichés, generic introductions, false certainty, keyword stuffing
 9. Link only to internal articles that exist.
 10. Distinguish facts, reports, opinions, tests, and inference.
 11. Do not claim hands on testing unless the run actually performed and documented that test.
-12. Use `author: Tech Updates`.
+12. Use `author: Deepak Parmar`.
 
 ## Authority question template
 
