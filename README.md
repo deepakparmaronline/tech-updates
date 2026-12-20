@@ -28,11 +28,11 @@ The static website is written to `out/`.
 4. Add its 16:9 image under `public/images/`.
 5. Write at least 1,200 original words using the required headings.
 6. Run `npm run validate:content` and `npm run build`.
-7. Commit and push. No component or layout edit is required. The article is added to its generated category sitemap automatically.
+7. Commit and push. No component or layout edit is required. The article is added to `/sitemap.xml` automatically.
 
 ## Architecture
 
-- `app/` — reusable routes, metadata, the master sitemap index, category sitemaps, robots, category and article pages
+- `app/` — reusable routes, metadata, the single XML sitemap, robots, category and article pages
 - `components/` — fixed header, footer, cards, search, theme and article tools
 - `content/articles/` — the only everyday publishing surface
 - `lib/articles.ts` — the single article parser and index

@@ -58,4 +58,4 @@ Follow the AI News and breaking news template in `docs/CONTENT_STYLE.md`. Put th
 
 Create both news articles and their images as part of the same complete batch as the Semrush queue articles. Prepare and validate the entire batch before the first GitHub content write, then include all articles, images, and queue-only ledger rows in one normal content commit directly on `main` and push `origin/main`. This follows the owner's December 13, 2026 instruction and replaces the former daily publisher branch/finisher flow. Never publish a news-only partial batch or create a publishing branch, pull request, duplicate schedule, or alternative deployment path.
 
-After validation and deployment, verify both article pages, `/ai-news/`, the homepage, `/sitemap.xml`, and `/sitemaps/ai-news/sitemap.xml`, along with every other URL required by `docs/AUTOMATION.md`.
+After validation and deployment, verify both article pages, `/ai-news/`, the homepage, `/sitemap.xml` (containing both article URLs and `/ai-news/` directly), along with every other URL required by `docs/AUTOMATION.md`.

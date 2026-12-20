@@ -70,7 +70,7 @@ New category compatibility
 
 If a future queue introduces a clear new category, make only the smallest compatibility changes needed to support it. Add the exact category label to the registry in lib/articles.ts and the allowed category list in scripts/validate-content.mjs. Confirm that the existing generic category route generates its archive. Do not redesign the site, change global navigation, change components, or hard-code the article into a page.
 
-The sitemap system must remain automatic. The master /sitemap.xml must be a sitemap index. It must list /sitemaps/pages/sitemap.xml and one sub-sitemap for every registered category. A category sitemap must use /sitemaps/category-slug/sitemap.xml and contain the category archive plus all articles assigned to that category. A newly supported category must appear in the master index automatically after the build.
+The sitemap system must remain automatic. /sitemap.xml must be a single XML URL sitemap with one <urlset> containing every article, registered category archive, and general page directly. Old and new articles and newly supported category archives must appear automatically after the build. Do not create a sitemap index or child sitemaps.
 
 Research and writing
 
@@ -95,7 +95,7 @@ Run:
 npm run validate:content
 npm run build
 
-Fix every in-scope failure. Confirm that the number of new articles equals the number of queue CSV files counted at preflight. Confirm each new article, image, category archive, and related internal link exists in the static export. Inspect out/sitemap.xml and verify that it is a sitemap index. Verify that it lists every relevant category sitemap, and verify that every new article URL appears in its correct generated category sitemap.
+Fix every in-scope failure. Confirm that the number of new articles equals the number of queue CSV files counted at preflight. Confirm each new article, image, category archive, and related internal link exists in the static export. Inspect out/sitemap.xml and verify that it is a single <urlset>. Verify that every old and new article URL and every registered category archive appears directly in it, and that no child sitemap files are generated.
 
 Used keyword ledger before the commit
 
@@ -103,7 +103,7 @@ Only after the entire batch passes content validation, the production build, sta
 
 Include the ledger change with the same publication commit. Do not wait for live deployment. Do not add rows for an incomplete or failing batch, and never delete or rewrite earlier ledger rows.
 
-Inspect the Git diff and stage only the intended article files, image files, ledger rows, required category or sitemap compatibility changes, and justified documentation updates. Commit them to `main` with a clear message and push to `origin/main`. Confirm that the GitHub validation, production build, and Hostinger branch workflows succeed. Confirm that Hostinger deploys the generated branch. Open every new live article URL and verify the homepage, every relevant category page, the live master sitemap index, and every relevant category sitemap.
+Inspect the Git diff and stage only the intended article files, image files, ledger rows, required category or sitemap compatibility changes, and justified documentation updates. Commit them to `main` with a clear message and push to `origin/main`. Confirm that the GitHub validation, production build, and Hostinger branch workflows succeed. Confirm that Hostinger deploys the generated branch. Open every new live article URL and verify the homepage, every relevant category page, the live /sitemap.xml and its article and category archive entries.
 
 If the environment cannot browse current sources, create and save distinct article images, edit repository files, run content validation, run the production build, inspect the static export, push to `main`, inspect workflows, or verify the live site, complete every safe step available and report the exact blocker without claiming publication. Do not append the selected keywords to the used-keyword ledger unless every required local check passed. Stop and ask me only if the workflow requires a new login, OAuth grant, CAPTCHA, OTP, 2FA, payment, destructive operation, DNS or hosting change, permission change, force push, or a decision that would materially alter the requested scope.
 
@@ -119,11 +119,11 @@ Finish with a concise report containing:
 - any new category compatibility changes
 - whether the Semrush backlog documentation required an update and why
 - validation and build results
-- master sitemap index and relevant category sitemap checks
+- single sitemap and article/category archive coverage checks
 - ledger rows added to the publication commit
 - committed file manifest, commit hash, and push result
 - GitHub Actions and Hostinger deployment results
-- every verified article, category, homepage, master sitemap, and category sitemap URL
+- every verified article, category, homepage, sitemap URL
 - any unresolved fact, access problem, or blocker
 
 Begin now and continue autonomously until the full batch is published and verified, or until a repository-defined stop condition occurs.

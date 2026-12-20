@@ -38,7 +38,7 @@ This list documents the current snapshot. The filesystem is authoritative during
 6. Verify current claims with at least two authoritative sources per article.
 7. Do not write a partial batch. If any queue cannot supply one eligible topic, stop before article creation and report it.
 8. After the entire batch passes content validation, the production build, static page checks, and sitemap checks, append exactly one ledger row per queue article before the publication commit. Include the ledger with the same verified batch. Do not append rows for an incomplete or failing batch.
-9. Verify the master sitemap index and every relevant category sitemap.
+9. Verify every new article URL and relevant category archive appears directly in `/sitemap.xml`.
 
 The original queues use the October 13, 2026 US snapshot. AI Media, n8n, NotebookLM, GitHub Copilot and AI Agents use the December 11, 2026 US Questions export with All Keywords and KD 0–49. Native CSVs omit relevance and metric update dates. These fields stay empty and the ranking uses volume and KD. Never fabricate or silently refresh metrics.
 

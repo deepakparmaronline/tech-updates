@@ -61,9 +61,9 @@ After creating all qualifying articles and images, run:
 `npm run validate:content`
 `npm run build`
 
-Fix every in-scope failure. Confirm that all new article pages and category pages are included in the static export. Confirm that `/sitemap.xml` is a sitemap index and that every new article appears in the correct `/sitemaps/category-slug/sitemap.xml` file.
+Fix every in-scope failure. Confirm that all new article pages and category pages are included in the static export. Confirm that `/sitemap.xml` is a single `<urlset>` and that every new article and relevant category archive appears directly in it.
 
-After all local checks pass, inspect the Git diff and stage only the intended article files, image files, and any narrowly required compatibility or documentation changes. Commit them to `main` with a clear message and push to `origin/main`. Confirm that the GitHub validation, production build, and Hostinger branch workflows succeed. Confirm that Hostinger deploys the generated branch. Open every new live article URL and verify the homepage, every relevant category page, `/ai-news/` when used, the live master sitemap index, and every relevant category sitemap.
+After all local checks pass, inspect the Git diff and stage only the intended article files, image files, and any narrowly required compatibility or documentation changes. Commit them to `main` with a clear message and push to `origin/main`. Confirm that the GitHub validation, production build, and Hostinger branch workflows succeed. Confirm that Hostinger deploys the generated branch. Open every new live article URL and verify the homepage, every relevant category page, `/ai-news/` when used, the live `/sitemap.xml` and its article and category archive entries.
 
 If the environment cannot browse current sources, create and save distinct article images, edit repository files, run content validation, run the production build, inspect the static export, push to `main`, inspect workflows, or verify the live site, complete every safe step available and report the exact blocker without claiming publication. Stop and ask me only if the workflow requires a new login, OAuth grant, CAPTCHA, OTP, 2FA, payment, destructive action, permission change, DNS or hosting change, force push, or a decision that would materially change the requested scope. Never expose credentials or authentication data.
 
@@ -79,7 +79,7 @@ Finish with a concise run report containing:
 - validation and build results
 - committed file manifest, commit hash, and push result
 - GitHub Actions and Hostinger deployment results
-- every verified article, category, homepage, master sitemap, and category sitemap URL
+- every verified article, category, homepage, sitemap URL
 - any unresolved fact, access problem, or blocker
 
 Begin now and continue autonomously until the complete news batch is published and verified, or until a repository-defined stop condition occurs.

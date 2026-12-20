@@ -99,7 +99,7 @@ The primary category comes from article frontmatter. Category routes are generat
 
 The `AI News` archive uses the canonical public route `/ai-news/`. Other category archives continue to use `/category/category-slug/`.
 
-The master `/sitemap.xml` is a sitemap index. It links to the general pages sitemap and one generated XML sitemap for every registered category. Adding an article automatically places it in its category sitemap. Adding a supported category automatically creates its category sitemap during the next build.
+`/sitemap.xml` is the single XML URL sitemap. It contains all articles, registered category archives, and general pages directly in one `<urlset>`. Every build automatically includes old and new article URLs and supported category archives. Do not create child sitemaps or a sitemap index. Retired `/sitemaps/category-slug/sitemap.xml` URLs permanently redirect to `/sitemap.xml`.
 
 The manual topic-selection and category rules are defined in `docs/ARTICLE_RESEARCH_AND_PUBLISHING.md`. That file is the source of truth for research and category selection.
 
