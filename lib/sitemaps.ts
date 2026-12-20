@@ -1,4 +1,4 @@
-import { categorySitemapSlug, getAllArticles, getCategories, getCategoryHref } from '@/lib/articles';
+import { getAllArticles, getCategories, getCategoryHref } from '@/lib/articles';
 import { getArticleHref } from '@/lib/article-routes';
 
 const XML_HEADER = '<?xml version="1.0" encoding="UTF-8"?>';
@@ -20,41 +20,28 @@ const urlEntry = (url: string, lastModified?: string) => [
   '  </url>',
 ].join('\n');
 
-export const getSitemapKeys = () => [
-  'pages',
-  ...getCategories().map(categorySitemapSlug),
-];
-
-export function buildSitemapIndex() {
+export function buildSitemap() {
   const base = getSiteUrl();
-  const entries = getSitemapKeys().map((key) => [
-    '  <sitemap>',
-    `    <loc>${escapeXml(encodeURI(`${base}/sitemaps/${key}/sitemap.xml`))}</loc>`,
-    '  </sitemap>',
-  ].join('\n'));
+  const articles = getAllArticles();
+  const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/'];
+  const urls = new Map<string, string | undefined>(
+    paths.map((pathname, index) => [`${base}${pathname}`, index === 0 ? articles[0]?.date : undefined]),
+  );
 
-  return `${XML_HEADER}\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</sitemapindex>\n`;
-}
-
-export function buildUrlSitemap(key: string) {
-  const base = getSiteUrl();
-
-  if (key === 'pages') {
-    const articles = getAllArticles();
-    const latestDate = articles[0]?.date;
-    const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/'];
-    const entries = paths.map((pathname, index) => urlEntry(`${base}${pathname}`, index === 0 ? latestDate : undefined));
-    return `${XML_HEADER}\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`;
+  for (const category of getCategories()) {
+    urls.set(`${base}${getCategoryHref(category)}`, articles.find((article) => article.category === category)?.date);
   }
 
-  const category = getCategories().find((item) => categorySitemapSlug(item) === key);
-  if (!category) return null;
+  for (const article of articles) {
+    urls.set(`${base}${getArticleHref(article)}`, article.date);
+  }
 
-  const articles = getAllArticles().filter((article) => article.category === category);
-  const entries = [
-    urlEntry(`${base}${getCategoryHref(category)}`, articles[0]?.date),
-    ...articles.map((article) => urlEntry(`${base}${getArticleHref(article)}`, article.date)),
-  ];
+  const entries = [...urls].map(([url, lastModified]) => urlEntry(url, lastModified));
+  const xml = `${XML_HEADER}\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`;
 
-  return `${XML_HEADER}\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`;
+  if (urls.size > 50_000 || Buffer.byteLength(xml, 'utf8') > 50 * 1024 * 1024) {
+    throw new Error('The single sitemap exceeds the 50,000 URL or 50 MB uncompressed limit.');
+  }
+
+  return xml;
 }

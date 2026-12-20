@@ -81,7 +81,7 @@ npm run build
 
 Fix ordinary metadata, frontmatter, heading, FAQ, word-count, image, link, dependency, and build errors and repeat the affected checks until the complete batch passes. Do not stop at a diagnosis of a correctable error.
 
-Also check what the validator does not fully enforce: heading order, FAQ/body consistency, image dimensions and distinctness, all internal routes, source quality, freshness, and semantic duplicate intent. Inspect every new static article and image, relevant category archives, `out/sitemap.xml`, and every relevant category sitemap.
+Also check what the validator does not fully enforce: heading order, FAQ/body consistency, image dimensions and distinctness, all internal routes, source quality, freshness, and semantic duplicate intent. Inspect every new static article and image, relevant category archives, `out/sitemap.xml`, verifying that every new article and relevant category archive appears directly in its single `<urlset>`.
 
 Only after the entire batch passes content validation, the production build, static page checks, and sitemap checks, append exactly one ledger row per queue article. Preserve the existing header and every earlier row. Record the captured date, article slug, category, canonical topic when applicable, exact primary keyword, and exact source queue path. Confirm one-to-one correspondence among distinct queues, selected source rows, articles, and ledger additions. Never append news-only rows.
 
@@ -117,7 +117,7 @@ After pushing:
 2. Confirm `Build Hostinger branch` succeeds and its `Deploy-<main SHA>` output identifies the current main source used.
 3. Confirm `hostinger-dist` corresponds to that source and contains the complete batch.
 4. Verify each new live article has a successful response, expected title, canonical URL, and working image.
-5. Verify the homepage, `/ai-news/`, relevant category archives, master sitemap, and every relevant category sitemap show the batch.
+5. Verify the homepage, `/ai-news/`, relevant category archives, `/sitemap.xml` show the batch.
 6. If deployment is delayed or a workflow does not start, inspect status and logs, then use a supported manual dispatch or rerun where available. Do not report deployment from an older successful run or cached search snippet.
 
 Distinguish drafted, committed, pushed, generated/deployed, and live-verified stages. Only report publication success after the full required evidence passes.

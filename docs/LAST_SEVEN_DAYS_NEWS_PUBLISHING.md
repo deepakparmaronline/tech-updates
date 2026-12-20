@@ -133,7 +133,7 @@ npm run validate:content
 npm run build
 ```
 
-Fix every failure. Confirm that each selected category route builds, `/sitemap.xml` is a sitemap index, and each new article appears in its generated category sitemap under `/sitemaps/category-slug/sitemap.xml`. For the full prompt or a publish request, commit only intended files, push to `main`, confirm GitHub Actions succeeds, confirm Hostinger deploys, then open every new article URL, `/ai-news/` when used, the homepage, relevant brand category pages, the master sitemap index, and each relevant category sitemap.
+Fix every failure. Confirm that each selected category route builds, `/sitemap.xml` is a single `<urlset>`, and each new article and relevant category archive appears directly in it. For the full prompt or a publish request, commit only intended files, push to `main`, confirm GitHub Actions succeeds, confirm Hostinger deploys, then open every new article URL, `/ai-news/` when used, the homepage, relevant brand category pages, the single `/sitemap.xml` and its article and category archive entries.
 
 Do not report an article as published until the commit, push, workflow, deployment, and live checks have succeeded.
 

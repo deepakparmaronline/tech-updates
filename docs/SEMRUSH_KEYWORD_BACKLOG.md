@@ -99,7 +99,7 @@ The table above lists the current mappings. For a future CSV:
 2. If there is no category column, derive a readable category label from the filename stem.
 3. Stop for owner direction if the category is ambiguous or conflicts with an existing label.
 4. Add the category to `lib/articles.ts` and `scripts/validate-content.mjs` only when required.
-5. Confirm its generated archive route, breadcrumb, static export, master sitemap entry, and `/sitemaps/category-slug/sitemap.xml` file.
+5. Confirm its generated archive route, breadcrumb, static export, category archive and article entries directly in the single `/sitemap.xml` file.
 6. Do not redesign navigation or the site to add a category.
 
 ## Used keyword ledger

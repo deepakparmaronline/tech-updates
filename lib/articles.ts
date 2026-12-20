@@ -9,7 +9,6 @@ const directory = path.join(process.cwd(), 'content/articles');
 const slugify = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 export const categorySlug = (value: string) => ['AI News', 'AI Agents', 'GitHub Copilot', 'AI Media'].includes(value) ? slugify(value) : value.toLowerCase();
 export const getCategoryHref = (category: string) => category === 'AI News' ? '/ai-news/' : `/category/${categorySlug(category)}/`;
-export const categorySitemapSlug = (value: string) => slugify(value);
 
 export function getAllArticles(): Article[] {
   if (!fs.existsSync(directory)) return [];
