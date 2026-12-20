@@ -239,3 +239,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-19,add-openai-api-key-to-n8n,n8n,,how to add openai api key to n8n node,data/semrush/queues/n8n.csv
 2026-12-19,how-to-study-with-notebooklm,NotebookLM,,how to use notebooklm to study,data/semrush/queues/notebooklm.csv
 2026-12-19,is-perplexity-comet-safe,Perplexity,,is perplexity comet ai safe,data/semrush/queues/perplexity.csv
+2026-12-20,agentic-ai-vs-generative-ai,AI Agents,,what is the difference between agentic ai and generative ai,data/semrush/queues/ai-agents.csv
+2026-12-20,make-ai-pictures-for-free,AI Media,,how to make ai pictures for free,data/semrush/queues/ai-media.csv
+2026-12-20,workable-alternatives,Alternatives,workable,workable alternatives,data/semrush/queues/alternatives.csv
+2026-12-20,get-chatgpt-plus-free-trial,ChatGPT,,how to get chatgpt plus for free,data/semrush/queues/chatgpt.csv
+2026-12-20,how-to-personalize-claude,Claude,,how to personalize claude,data/semrush/queues/claude.csv
+2026-12-20,gemini-image-editing-not-working,Gemini,,why cant gemini edit images anymore,data/semrush/queues/gemini.csv
+2026-12-20,use-github-copilot-in-vs-code,GitHub Copilot,,how to use github copilot,data/semrush/queues/github-copilot.csv
+2026-12-20,is-n8n-open-source,n8n,,is n8n open source,data/semrush/queues/n8n.csv
+2026-12-20,notebooklm-file-upload-limits,NotebookLM,,how many files can i upload to notebooklm,data/semrush/queues/notebooklm.csv
+2026-12-20,is-perplexity-computer-worth-it,Perplexity,,is perplexity computer worth it,data/semrush/queues/perplexity.csv
