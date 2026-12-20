@@ -23,18 +23,19 @@ const urlEntry = (url: string, lastModified?: string) => [
 export function buildSitemap() {
   const base = getSiteUrl();
   const articles = getAllArticles();
-  const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/'];
+  // getAllArticles() returns newest first; preserve that order at the top.
   const urls = new Map<string, string | undefined>(
-    paths.map((pathname, index) => [`${base}${pathname}`, index === 0 ? articles[0]?.date : undefined]),
+    articles.map((article) => [`${base}${getArticleHref(article)}`, article.date]),
   );
 
   for (const category of getCategories()) {
     urls.set(`${base}${getCategoryHref(category)}`, articles.find((article) => article.category === category)?.date);
   }
 
-  for (const article of articles) {
-    urls.set(`${base}${getArticleHref(article)}`, article.date);
-  }
+  const paths = ['/', '/search/', '/about/', '/contact/', '/editorial-policy/', '/privacy/'];
+  paths.forEach((pathname, index) => {
+    urls.set(`${base}${pathname}`, index === 0 ? articles[0]?.date : undefined);
+  });
 
   const entries = [...urls].map(([url, lastModified]) => urlEntry(url, lastModified));
   const xml = `${XML_HEADER}\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`;
