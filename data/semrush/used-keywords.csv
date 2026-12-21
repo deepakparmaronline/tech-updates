@@ -249,3 +249,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-20,is-n8n-open-source,n8n,,is n8n open source,data/semrush/queues/n8n.csv
 2026-12-20,notebooklm-file-upload-limits,NotebookLM,,how many files can i upload to notebooklm,data/semrush/queues/notebooklm.csv
 2026-12-20,is-perplexity-computer-worth-it,Perplexity,,is perplexity computer worth it,data/semrush/queues/perplexity.csv
+2026-12-21,ai-agent-identity-and-access,AI Agents,,should ai agents have their own identity permission system,data/semrush/queues/ai-agents.csv
+2026-12-21,make-skeleton-ai-videos,AI Media,,how to make skeleton ai videos,data/semrush/queues/ai-media.csv
+2026-12-21,skool-alternatives,Alternatives,skool,skool alternatives,data/semrush/queues/alternatives.csv
+2026-12-21,use-ai-vs-chatgpt,ChatGPT,,is use.ai the same as chatgpt,data/semrush/queues/chatgpt.csv
+2026-12-21,claude-nsfw-content-rules,Claude,,is claude ai nsfw friendly,data/semrush/queues/claude.csv
+2026-12-21,best-gemini-model-for-your-task,Gemini,,what is the best gemini model,data/semrush/queues/gemini.csv
+2026-12-21,is-github-copilot-worth-it,GitHub Copilot,,is github copilot worth it,data/semrush/queues/github-copilot.csv
+2026-12-21,connect-claude-to-n8n,n8n,,how to connect claude to n8n,data/semrush/queues/n8n.csv
+2026-12-21,use-notebooklm-in-vietnamese,NotebookLM,,how to use notebooklm in vietnamese language,data/semrush/queues/notebooklm.csv
+2026-12-21,use-claude-in-perplexity,Perplexity,,does perplexity have claude,data/semrush/queues/perplexity.csv
