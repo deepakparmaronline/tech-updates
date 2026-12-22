@@ -259,3 +259,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-21,connect-claude-to-n8n,n8n,,how to connect claude to n8n,data/semrush/queues/n8n.csv
 2026-12-21,use-notebooklm-in-vietnamese,NotebookLM,,how to use notebooklm in vietnamese language,data/semrush/queues/notebooklm.csv
 2026-12-21,use-claude-in-perplexity,Perplexity,,does perplexity have claude,data/semrush/queues/perplexity.csv
+2026-12-22,which-tasks-suit-agentic-ai,AI Agents,,which type of task is agentic ai most appropriate,data/semrush/queues/ai-agents.csv
+2026-12-22,does-grok-ai-generate-videos,AI Media,,does grok ai generate videos 2026,data/semrush/queues/ai-media.csv
+2026-12-22,softr-alternatives,Alternatives,softr,softr alternatives,data/semrush/queues/alternatives.csv
+2026-12-22,can-chatgpt-voice-read-word-documents,ChatGPT,,can chatgpt voice read word documents,data/semrush/queues/chatgpt.csv
+2026-12-22,how-to-download-a-claude-chat-session,Claude,,how to download a claude chat session,data/semrush/queues/claude.csv
+2026-12-22,how-to-activate-gemini-on-android,Gemini,,how to activate gemini,data/semrush/queues/gemini.csv
+2026-12-22,sign-out-github-copilot-vs-code,GitHub Copilot,,how to sign out of github copilot in vscode,data/semrush/queues/github-copilot.csv
+2026-12-22,how-to-update-n8n,n8n,,how to update n8n,data/semrush/queues/n8n.csv
+2026-12-22,does-notebooklm-have-an-api,NotebookLM,,does notebooklm have an api,data/semrush/queues/notebooklm.csv
+2026-12-22,is-perplexity-owned-by-anthropic,Perplexity,,is perplexity anthropic,data/semrush/queues/perplexity.csv
