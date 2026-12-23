@@ -269,3 +269,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-22,how-to-update-n8n,n8n,,how to update n8n,data/semrush/queues/n8n.csv
 2026-12-22,does-notebooklm-have-an-api,NotebookLM,,does notebooklm have an api,data/semrush/queues/notebooklm.csv
 2026-12-22,is-perplexity-owned-by-anthropic,Perplexity,,is perplexity anthropic,data/semrush/queues/perplexity.csv
+2026-12-23,how-ai-agents-help-executives,AI Agents,,how can ai agents help executives,data/semrush/queues/ai-agents.csv
+2026-12-23,can-humans-recognize-ai-generated-images,AI Media,,can humans recognize ai generated images,data/semrush/queues/ai-media.csv
+2026-12-23,glide-alternatives,Alternatives,glide,glide alternatives,data/semrush/queues/alternatives.csv
+2026-12-23,is-a-chatbot-the-same-as-chatgpt,ChatGPT,,is chatbot the same as chatgpt,data/semrush/queues/chatgpt.csv
+2026-12-23,how-to-add-claude-to-powerpoint,Claude,,how to add claude to powerpoint,data/semrush/queues/claude.csv
+2026-12-23,how-to-uninstall-gemini,Gemini,,how to uninstall gemini,data/semrush/queues/gemini.csv
+2026-12-23,install-github-copilot-cli,GitHub Copilot,,how to install github copilot cli,data/semrush/queues/github-copilot.csv
+2026-12-23,how-to-cancel-n8n-subscription,n8n,,how to cancel n8n subscription,data/semrush/queues/n8n.csv
+2026-12-23,notebooklm-vs-chatgpt,NotebookLM,,what is the difference between notebooklm and chatgpt,data/semrush/queues/notebooklm.csv
+2026-12-23,how-much-is-perplexity-pro,Perplexity,,how much is perplexity pro,data/semrush/queues/perplexity.csv
