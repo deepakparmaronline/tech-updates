@@ -279,3 +279,13 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-23,how-to-cancel-n8n-subscription,n8n,,how to cancel n8n subscription,data/semrush/queues/n8n.csv
 2026-12-23,notebooklm-vs-chatgpt,NotebookLM,,what is the difference between notebooklm and chatgpt,data/semrush/queues/notebooklm.csv
 2026-12-23,how-much-is-perplexity-pro,Perplexity,,how much is perplexity pro,data/semrush/queues/perplexity.csv
+2026-12-24,ai-agent-live-product-demo,AI Agents,,how does an ai agent handle a live product demo,data/semrush/queues/ai-agents.csv
+2026-12-24,create-3d-animation-video-with-ai,AI Media,,how to create 3d animation video using ai,data/semrush/queues/ai-media.csv
+2026-12-24,slite-alternatives,Alternatives,slite,slite alternative,data/semrush/queues/alternatives.csv
+2026-12-24,when-is-it-okay-to-use-chatgpt,ChatGPT,,when is it okay to use chatgpt,data/semrush/queues/chatgpt.csv
+2026-12-24,claude-cowork-vs-chat,Claude,,when to use claude cowork vs chat,data/semrush/queues/claude.csv
+2026-12-24,use-gemini-to-call-someone,Gemini,,how to use gemini to call someone,data/semrush/queues/gemini.csv
+2026-12-24,disable-copilot-in-vs-code,GitHub Copilot,,how to disable copilot in vscode,data/semrush/queues/github-copilot.csv
+2026-12-24,what-is-an-n8n-workflow,n8n,,what is n8n workflow,data/semrush/queues/n8n.csv
+2026-12-24,does-notebooklm-train-on-your-data,NotebookLM,,does notebooklm train on your data,data/semrush/queues/notebooklm.csv
+2026-12-24,is-perplexity-an-indian-company,Perplexity,,is perplexity indian company,data/semrush/queues/perplexity.csv
