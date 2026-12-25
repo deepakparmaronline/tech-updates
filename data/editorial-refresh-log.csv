@@ -1,0 +1,5 @@
+date,url_path,original_contribution,evidence
+2026-12-25,/articles/how-to-change-chatgpt-model/,Interface decision map and repeatable same-model reasoning comparison,Official documentation; illustrative arithmetic independently checked
+2026-12-25,/articles/cant-edit-previous-chatgpt-message/,Non-destructive diagnostic and earlier-version recovery sequence,"Official documentation; proposed diagnostic, not a live UI test"
+2026-12-25,/articles/how-to-change-chatgpt-voice/,"Current voice mode retirement, comparison procedure and audio fault isolation",Official documentation; proposed sample test
+2026-12-25,/articles/github-actions-scheduled-workflows-not-running/,CLI event inspection and signal-only diagnostic workflow,"Local CLI option review, synthetic shell logging and UTC conversion; no deployed test workflow"

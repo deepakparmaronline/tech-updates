@@ -16,7 +16,7 @@ const articles = files.map((file) => {
   return { file, slug, data, content };
 });
 const articlesBySlug = new Map(articles.map((article) => [article.slug, article]));
-const reservedRootSlugs = new Set(['about', 'ai-news', 'articles', 'category', 'contact', 'editorial-policy', 'privacy', 'search', 'sitemap.xml', 'sitemaps']);
+const reservedRootSlugs = new Set(['about', 'ai-news', 'articles', 'category', 'contact', 'editorial-policy', 'privacy', 'search', 'rss.xml', 'sitemap.xml', 'sitemaps']);
 const errors = [];
 const seenImages = new Map();
 
@@ -27,7 +27,8 @@ for (const { file, slug, data, content } of articles) {
   if (!allowed.includes(data.category)) errors.push(`${file}: unsupported category ${data.category}`);
   if (!Array.isArray(data.tags) || data.tags.length < 2) errors.push(`${file}: add at least two tags`);
   if (!Array.isArray(data.keyTakeaways) || data.keyTakeaways.length < 3) errors.push(`${file}: add at least three key takeaways`);
-  if (!Array.isArray(data.faqs) || data.faqs.length < 6) errors.push(`${file}: add at least six FAQs`);
+  const flexible = data.editorialFormat === 'flexible';
+  if (!Array.isArray(data.faqs) || (!flexible && data.faqs.length < 6)) errors.push(file + ': legacy articles require six FAQs; flexible articles require an array (which may be empty)');
   const dateValue = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(dateValue)) errors.push(`${file}: date must be YYYY-MM-DD`);
   if (!/^\/images\//.test(data.featuredImage || '') || !fs.existsSync(path.join(root, 'public', data.featuredImage || ''))) errors.push(`${file}: featured image is missing`);
@@ -66,7 +67,7 @@ for (const { file, slug, data, content } of articles) {
     }
   }
   const words = content.replace(/[#*\`>\[\]()_-]/g, ' ').split(/\s+/).filter(Boolean).length;
-  const minimumWords = dateValue >= '2026-10-05' ? 1200 : 700;
+  const minimumWords = flexible ? 450 : dateValue >= '2026-10-05' ? 1200 : 700;
   if (words < minimumWords) errors.push(`${file}: body has ${words} words; minimum is ${minimumWords}`);
   if (data.category === 'Alternatives' && reservedRootSlugs.has(slug)) errors.push(`${file}: Alternatives slug conflicts with reserved root route ${slug}`);
 
@@ -85,8 +86,28 @@ for (const { file, slug, data, content } of articles) {
   const alternatives = ['Quick Answer', 'How We Chose These Alternatives', 'Best Alternatives', 'Comparison Table', 'How to Choose', 'What to Avoid', 'Key Takeaways', 'Related Reading', 'FAQ'];
   const news = ['News Summary', 'What Happened', 'Why It Matters', 'Key Details', 'Who Is Affected', 'What Happens Next', 'What We Know and Do Not Know', 'Key Takeaways', 'Related Reading', 'FAQ'];
   const headings = dateValue >= '2026-10-14' ? (data.category === 'Alternatives' ? alternatives : (data.category === 'AI News' || data.contentType === 'news' ? news : authority)) : legacy;
-  for (const heading of headings) {
-    if (!content.includes(`## ${heading}`)) errors.push(`${file}: missing section ${heading}`);
+  if (dateValue >= '2026-12-26' && !flexible) errors.push(file + ': new articles must use flexible editorial format');
+  if (flexible) {
+    if (typeof data.editorialContribution !== 'string' || data.editorialContribution.trim().length < 40) {
+      errors.push(file + ': describe the concrete original contribution');
+    }
+    const customHeadings = [...content.matchAll(/^## (.+)$/gm)].map(match => match[1].trim());
+    if (customHeadings.length < 2 || new Set(customHeadings.map(h => h.toLowerCase())).size !== customHeadings.length) {
+      errors.push(file + ': use at least two distinct descriptive sections');
+    }
+    const externalSources = new Set([...content.matchAll(/\]\((https?:\/\/[^)]+)\)/g)]
+      .map(match => match[1]).filter(url => !/^https?:\/\/(?:www\.)?techupates\.blog(?:\/|$)/i.test(url)));
+    if (externalSources.size < 2) errors.push(file + ': cite at least two distinct external sources in the article');
+    for (const faq of data.faqs || []) {
+      if (typeof faq.question !== 'string' || !faq.question.trim() || typeof faq.answer !== 'string' || !faq.answer.trim() ||
+          !content.includes(faq.question) || !content.includes(faq.answer)) {
+        errors.push(file + ': structured FAQ must match a visible question and answer');
+      }
+    }
+  } else {
+    for (const heading of headings) {
+      if (!content.includes('## ' + heading)) errors.push(file + ': missing section ' + heading);
+    }
   }
 }
 

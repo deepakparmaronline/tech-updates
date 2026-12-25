@@ -1,165 +1,67 @@
 ---
-title: "How to Change the ChatGPT Model on Web and Mobile"
-description: "Learn how to switch ChatGPT models on web, Android and iPhone, understand the model picker, and fix missing model options or plan limits."
-category: "ChatGPT"
-author: "Tech Updates"
-date: "2026-11-22"
-readingTime: "8 min read"
-featuredImage: "/images/how-to-change-chatgpt-model.svg"
+title: How to Change the ChatGPT Model on Web and Mobile
+description: >-
+  Learn how to switch ChatGPT models on web, Android and iPhone, understand the
+  model picker, and fix missing model options or plan limits.
+category: ChatGPT
+author: Deepak Parmar
+date: '2026-11-22'
+readingTime: 4 min read
+featuredImage: /images/how-to-change-chatgpt-model.svg
 tags:
-  - "ChatGPT model picker"
-  - "Change ChatGPT model"
-  - "ChatGPT settings"
-  - "AI models"
+  - ChatGPT model picker
+  - Change ChatGPT model
+  - ChatGPT settings
+  - AI models
 keyTakeaways:
-  - "Open the model picker at the top of a mobile conversation or near the message composer on the web."
-  - "Choose a model that is available to your plan and workspace rather than assuming every account has the same list."
-  - "A model selection applies to the conversation, but some tools, plan limits and workspace rules can still affect what you can do."
-  - "If a model is missing, check the account, plan, workspace permissions and app version before treating it as a technical fault."
-faqs:
-  - question: "How do I change the model in ChatGPT?"
-    answer: "Open a chat, select the model name in the model picker, and choose an available model or thinking level. The picker appears near the composer on web and at the top of a conversation on mobile."
-  - question: "Can I change the ChatGPT model after starting a chat?"
-    answer: "Yes, when the model picker offers another option. Select the model you want before sending the next prompt. Availability can depend on the account and workspace."
-  - question: "Why can I not see a model in ChatGPT?"
-    answer: "The model may not be included in your plan, may not have reached your account yet, or may be disabled by a workspace administrator."
-  - question: "Does changing the model create a new chat?"
-    answer: "Usually you can change the model within the current conversation. The visible controls and available choices can vary by app version and workspace."
-  - question: "Can Free users choose every ChatGPT model?"
-    answer: "No. Model access depends on the plan. Free and Go users have a different set of model and thinking options from paid users."
-  - question: "What is the difference between a model and thinking level?"
-    answer: "The model is the AI system selected for the response. A thinking level controls how much reasoning effort an available model uses, where that control is offered."
+  - Start with the model or reasoning control in the message box.
+  - >-
+    Choose a specific model before moving the effort slider if you want to
+    isolate one variable.
+  - >-
+    Separate Chat and Work tabs and combined Chat interfaces may display
+    different controls.
+faqs: []
+editorialFormat: flexible
+editorialContribution: >-
+  An interface-based decision map and controlled comparison procedure to
+  separate model changes from reasoning effort or account access.
 ---
-You can change the ChatGPT model from the model picker before sending a message. On the web, look near the message composer. On Android and iPhone, look at the top of the conversation. Select the model or reasoning option you want from the choices shown in your account. The list is not identical for every user because access depends on the plan, app rollout and workspace settings.
+If your ChatGPT app no longer has the model menu shown in a tutorial, you may be looking at a newer interface. Open a chat and select the current model or reasoning control in the message box. Choose an available model before sending your next message.
 
-## Short Answer
+Moving the reasoning slider is not always the same as choosing a different model. OpenAI now documents both combined Chat and Work and a separate-tab experience. Here is how to identify yours without reinstalling anything.
 
-Open a conversation and tap or click the model name. Choose an available model from the menu. If the menu offers thinking levels, choose the effort level that fits the task. Use a fast option for everyday questions and a higher reasoning option for work that needs more careful analysis, when your plan includes it.
+## First, match your screen to the right instructions
 
-The model picker is an account feature, not a setting that must be changed in the phone's Android or iOS settings. You do not need to create a new account or reinstall ChatGPT just to switch models. If the option is missing, check whether you are in the correct account and whether your plan or organisation provides access.
+These paths were checked against OpenAI's [model selection guide](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt) on December 25, 2026. They are documented controls, not a claim that every subscription was tested.
 
-OpenAI's [model guide](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) explains current model and thinking choices. Its [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) document changes to the picker over time. These official pages are more reliable than old screenshots because the menu can change during a rollout.
+| What your screen shows | Where to go |
+| --- | --- |
+| One reasoning slider | Open the model or effort label in the message box. Choose the model above the slider if you want a specific one. |
+| Separate Chat and Work tabs on the web | Open the tab you intend to use. Select the thinking level in the message box, then open the model list when offered. |
+| Separate tabs on iPhone or Android | Open Chat and inspect the message-box picker. If it only shows effort levels, look for Model under Settings > General. |
+| Free or Go without a model list | Use Think on the web or Think harder in the mobile plus menu where available. A reasoning option does not necessarily give you a model menu. |
 
-## What the Question Really Means
+The default setting can automatically select a different model when you move from a low effort level to a higher one. In the combined experience, selecting an individual model first limits the slider to that model's supported options. For different plan access, refer to the live settings and [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), not a screenshot from a different account.
 
-People often use the word model to mean three different things: the AI model, the response speed or reasoning setting, and the tool or feature used in a chat. They are related but not identical. Selecting a different model changes which AI system handles the next response. Selecting a thinking level changes how much reasoning effort an available model uses. Selecting a tool such as data analysis or web search changes the work the assistant can perform.
+## A model-switch test you can repeat
 
-A model picker can show different names based on plan and account access. A personal paid account may show options that are not available to a Free account. A work or school workspace can also restrict models through administrator settings. A feature may be announced publicly but still roll out gradually, so two people using the same app version may see different choices.
+Suppose you need ChatGPT to compare a pair of invoices. You want to know whether a higher reasoning level improves its checking while keeping the model the same.
 
-It is useful to decide what you need before switching. A simple question does not always need the highest reasoning setting. A coding task, detailed research request or complex comparison may benefit from a model designed for more involved work. If a model is slower or has a tighter usage allowance, save it for tasks where the difference matters.
+1. Start a blank chat and choose a specific available model instead of Default.
+2. Record the model label and selected reasoning level. Use invented invoice values, not actual customer records.
+3. Send: "Invoice A has 3 items costing 125, 240 and 400. Invoice B has 2 items costing 399 and 350. Show the totals and the difference."
+4. The correct totals are 765 and 749, a difference of 16. Check them against a calculator.
+5. Start a second blank chat, select the same model and choose a different effort level. Send exactly the same prompt. Record the settings and compare the replies.
 
-## How It Works
+This does not establish that one model is better overall. It lets you see which control you actually changed, using a question with a verifiable answer. If the second chat uses a different model because you left Default selected, the experiment changes two variables at once. A larger document task would be a better test of reasoning quality, but this example shows how to set up a fair comparison without sharing sensitive information or guessing from output style.
 
-The model picker tells ChatGPT which available model should handle a response. When you select a choice, the next message is processed using that selection, subject to any automatic routing or product rules described in the interface. The picker may also include an option that lets ChatGPT decide when to use more reasoning. The exact label can change as OpenAI updates the interface.
+## When no model name is available
 
-On web, the model picker appears close to the message composer. On mobile, it is normally at the top of the conversation. If you cannot see it, make sure the chat is open and the app is updated. In a managed workspace, the organisation may have a smaller model list than a personal account.
+First check whether you are signed into the account you intended to use. Work and school workspaces may limit model access. A retired model may no longer be selectable even though a conversation originally used it. OpenAI's guide describes the model menu and retirement information, including the cases where a supported replacement is used for an existing chat.
 
-Some interfaces separate the model choice from the thinking effort. A model is the underlying system. Thinking effort controls how much time or computation the model uses for a response. A higher effort setting can help with multi step reasoning, but it does not guarantee a correct answer. You should still check important calculations, sources and code.
+If you can choose models in a fresh chat but not an old project, inspect the workspace and the type of chat. If neither offers a model list, check your subscription and app version before assuming it is broken. The setting visible on your account is stronger evidence than an old tutorial.
 
-## Practical Steps
+One distinction is worth keeping: a model choice controls which model handles your next request; the effort setting controls the amount of reasoning available for that model. Neither grants a higher subscription tier automatically.
 
-### Change the model on the web
-
-1. Open ChatGPT in your browser and sign in to the correct account.
-2. Open an existing conversation or start a new one.
-3. Find the model name near the message composer.
-4. Click the model name to open the picker.
-5. Select one of the models shown in the list.
-6. If a thinking or effort control appears, choose the level you need.
-7. Send your next prompt and check the response.
-
-If the interface shows a Configure or settings option inside the picker, open it to review available controls. Do not assume a setting described in an older tutorial is still present under the same label. OpenAI has changed the location and names of model and thinking controls across releases.
-
-### Change the model on Android
-
-1. Open the ChatGPT app.
-2. Sign in to the account you want to use.
-3. Open a conversation.
-4. Tap the model name at the top of the chat.
-5. Review the available choices.
-6. Tap the model you want to use.
-7. Return to the conversation and send a new message.
-
-If the picker does not appear, update the app through the Play Store and reopen it. A force close and restart can help refresh the interface after an update. Do not clear app storage as the first step because it can remove local app data and sign you out.
-
-### Change the model on iPhone
-
-1. Open ChatGPT on your iPhone.
-2. Open the conversation where you want to continue.
-3. Tap the model label near the top of the screen.
-4. Select an available model or reasoning option.
-5. Send the next message.
-
-If you use ChatGPT through a work or school account, check whether the workspace has its own model access rules. A personal account and a managed workspace can show different choices even on the same device.
-
-### Pick a model for the task
-
-Use the model description in the picker as the first guide. For everyday writing, quick explanations and simple questions, a faster model may be enough. For coding, long document analysis or research, consider a model and effort level designed for more complex work. If you are unsure, start with the default option and switch only when the answer needs more depth.
-
-## Common Problems
-
-### The model picker is missing
-
-Check that you are signed in and viewing a normal conversation. Update the app, refresh the browser and open a new chat. If you are using a managed workspace, ask the administrator whether model selection is restricted. A model rollout can also be staged, so a feature may not appear for every account at the same time.
-
-### The model appears but cannot be selected
-
-The option may be unavailable under your current plan, account region or workspace policy. Some options can be disabled when a usage limit is reached. Read the message shown in the picker rather than repeatedly tapping the same option. If the account is managed, the workspace owner may need to change access.
-
-### The selected model changes back
-
-Check whether the conversation is using an automatic selection option. Some interfaces can route a request based on task or availability. Select a named model if you need a specific choice and the option is available. If the setting keeps changing unexpectedly, record the app version and the exact model label before contacting support.
-
-### The menu looks different from a tutorial
-
-The model picker changes over time. A screenshot from an older release may show a different button location, model name or thinking label. Use the current help page and the labels visible in your account. Avoid following instructions that ask you to install unofficial extensions or modified apps to unlock a model.
-
-## What Does Not Work
-
-Changing the model in ChatGPT does not automatically upgrade your subscription. It does not remove usage limits or grant access to features that your plan does not include. A model name in a news article or public announcement does not mean it is available in every account.
-
-Reinstalling the app is also not a reliable way to unlock a model that is restricted by plan or workspace. Clearing browser cookies may sign you out, but it will not change account entitlements. Avoid third party scripts that claim to reveal hidden models or bypass the model picker. They can expose your account or session data.
-
-## Safety and Limitations
-
-Model availability, names and usage limits can change. A model that is visible today may be renamed, moved or retired later. Before building a workflow around one model, check the current official help page and confirm that the account you use has access.
-
-A higher reasoning setting is not a substitute for checking the result. Verify facts against primary sources, test generated code in a safe environment and review calculations before using them in a business decision. If you share private documents, follow your organisation's data policy and check which workspace is active.
-
-## Key Takeaways
-
-- Use the model picker near the composer on web or at the top of the mobile conversation.
-- Choose from the options visible in your account.
-- Model access depends on plan, rollout and workspace permissions.
-- Thinking effort and model selection are related but different controls.
-- Updating the app can fix an old interface, but it cannot grant a plan entitlement.
-
-## Related Reading
-
-If you want to change how ChatGPT speaks, see [How to Change ChatGPT Voice](https://techupates.blog/articles/how-to-change-chatgpt-voice/).
-
-## FAQ
-
-### How do I change the model in ChatGPT?
-
-Open the model picker near the web composer or at the top of a mobile conversation. Select an available model and send your next prompt.
-
-### Can I change the model after starting a chat?
-
-Yes, when the picker allows it. Select another available option before sending the next message. Some workspace or product rules may limit the choices.
-
-### Why can I not see a model in ChatGPT?
-
-The model may not be included in your plan, may still be rolling out, or may be restricted by your workspace administrator.
-
-### Does changing the model create a new chat?
-
-You can usually change the model inside the current conversation. The exact controls depend on the app version and account.
-
-### Can Free users choose every ChatGPT model?
-
-No. Free and Go accounts have different model and thinking options from paid accounts. Check the current plan details.
-
-### What is the difference between a model and thinking level?
-
-A model is the AI system that generates the response. A thinking level changes the reasoning effort available for that model.
+If your problem is the sound of spoken replies rather than the model's reasoning, see [how to change ChatGPT voice](https://techupates.blog/articles/how-to-change-chatgpt-voice/).
