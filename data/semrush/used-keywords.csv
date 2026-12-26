@@ -299,3 +299,4 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-25,should-i-learn-n8n,n8n,,should i learn n8n,data/semrush/queues/n8n.csv
 2026-12-25,create-presentation-in-notebooklm,NotebookLM,,how to use notebooklm to create a presentation,data/semrush/queues/notebooklm.csv
 2026-12-25,how-perplexity-handles-user-data,Perplexity,,how does perplexity ai handle user data,data/semrush/queues/perplexity.csv
+2026-12-26,monitor-n8n-remotely,n8n,,how to monitor n8n remotely,data/semrush/queues/n8n.csv
