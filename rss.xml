@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Tech Updates</title>
+<link>https://techupates.blog/</link>
+<description>Practical guides and verified news about AI, search, coding and automation.</description>
+<language>en</language>
+<atom:link href="https://techupates.blog/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How to Monitor n8n Remotely and Catch a Missed Run</title>
+<link>https://techupates.blog/articles/monitor-n8n-remotely/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/monitor-n8n-remotely/</guid>
+<description>Set up a check outside n8n that spots a missing report even when the server is healthy. Try a tested Python example that catches late and duplicate pings.</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+<category>n8n</category>
+</item>
+<item>
+<title>Why AI Agent Intent Matters for Enterprise Security Teams</title>
+<link>https://techupates.blog/articles/ai-agent-intent-enterprise-security/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/ai-agent-intent-enterprise-security/</guid>
+<description>An agent can have permission to send a file and still send the wrong one. Learn how to check the task, recipient and scope before a tool takes action.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Agents</category>
+</item>
+<item>
+<title>What AI Video Generators Still Get Wrong About Motion</title>
+<link>https://techupates.blog/articles/ai-video-generation-limitations/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/ai-video-generation-limitations/</guid>
+<description>A polished clip can hide broken physics, shifting details and missed actions. Use a simple shot review to decide what to generate, edit or film instead.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Media</category>
+</item>
+<item>
+<title>How Many Tokens Do You Get With ChatGPT Plus? A Guide</title>
+<link>https://techupates.blog/articles/chatgpt-plus-token-limits/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/chatgpt-plus-token-limits/</guid>
+<description>Find the ChatGPT Plus context windows for Instant and Reasoning, see where to check your remaining usage and learn why a long request can hit a limit.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>ChatGPT</category>
+</item>
+<item>
+<title>How to Check GitHub Copilot Usage and AI Credits Left</title>
+<link>https://techupates.blog/articles/check-github-copilot-usage/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/check-github-copilot-usage/</guid>
+<description>Find your GitHub Copilot usage in billing, Copilot settings or your editor. Read the credit totals, check the reset date and investigate unexpected costs.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>GitHub Copilot</category>
+</item>
+<item>
+<title>What Does the Publish Button Do in Claude Artifacts?</title>
+<link>https://techupates.blog/articles/claude-artifact-publish-button/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/claude-artifact-publish-button/</guid>
+<description>Learn who can open a published Claude artifact, how the Share button differs and what happens to links and stored data if you choose to unpublish it.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>Claude</category>
+</item>
+<item>
+<title>How to Use NotebookLM to Create a Presentation From Sources</title>
+<link>https://techupates.blog/articles/create-presentation-in-notebooklm/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/create-presentation-in-notebooklm/</guid>
+<description>Turn reports and notes into a NotebookLM slide deck. Choose sources, review the outline, revise individual slides and export a PDF or PowerPoint file.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>NotebookLM</category>
+</item>
+<item>
+<title>Dify 1.21.1 Adds a Beta Plugin for Claude Code and Codex</title>
+<link>https://techupates.blog/articles/dify-1-21-1-claude-code-codex/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/dify-1-21-1-claude-code-codex/</guid>
+<description>Dify users can build and test apps from local coding agents. The release also adds MCP access choices and a required upgrade order for workflow workers.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>How Accurate Is Gemini? A Practical Way to Check Answers</title>
+<link>https://techupates.blog/articles/how-accurate-is-gemini/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-accurate-is-gemini/</guid>
+<description>Check a Gemini answer for missing details, old figures and unsupported claims. Learn how to compare sources and measure accuracy on the tasks you do.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>Gemini</category>
+</item>
+<item>
+<title>How Perplexity AI Handles User Data, History and Memory</title>
+<link>https://techupates.blog/articles/how-perplexity-handles-user-data/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-perplexity-handles-user-data/</guid>
+<description>Learn what Perplexity saves, how to manage memory and AI Data Retention, where to export your data and what deleting a thread or account changes.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>Perplexity</category>
+</item>
+<item>
+<title>OpenClaw Beta Keeps Read Only Limits Across Restarts</title>
+<link>https://techupates.blog/articles/openclaw-beta-gateway-access/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/openclaw-beta-gateway-access/</guid>
+<description>OpenClaw fixes how a Gateway restart handles read only requests and when workers stop after access changes. See what the beta can and cannot restore.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>Quip Alternatives for Teams Moving Documents and Sheets</title>
+<link>https://techupates.blog/quip-alternatives/</link>
+<guid isPermaLink="true">https://techupates.blog/quip-alternatives/</guid>
+<description>Compare Notion and Google Workspace for a move from Quip. Check retirement dates, seat costs, spreadsheet formulas and Salesforce links before moving files.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>Alternatives</category>
+</item>
+<item>
+<title>Should You Learn n8n? Try One Small Workflow to Decide</title>
+<link>https://techupates.blog/articles/should-i-learn-n8n/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/should-i-learn-n8n/</guid>
+<description>Decide whether n8n is worth your time with a simple project, a realistic savings calculation and a guide to the data skills you will use every week.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+<category>n8n</category>
+</item>
+<item>
+<title>How an AI Agent Handles a Live Product Demo and Questions</title>
+<link>https://techupates.blog/articles/ai-agent-live-product-demo/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/ai-agent-live-product-demo/</guid>
+<description>See how an AI demo agent chooses what to show, handles an interruption and hands off hard questions. Use a sample buyer conversation to test your own demo.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Agents</category>
+</item>
+<item>
+<title>Claude Cowork vs Chat: When to Use Each for Your Work</title>
+<link>https://techupates.blog/articles/claude-cowork-vs-chat/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/claude-cowork-vs-chat/</guid>
+<description>Choose between Claude Cowork and Chat with a worked example. Learn when to hand over files, how to limit access and what to do if the mode selector is gone.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>Claude</category>
+</item>
+<item>
+<title>How to Create a 3D Animation Video With AI and Blender</title>
+<link>https://techupates.blog/articles/create-3d-animation-video-with-ai/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/create-3d-animation-video-with-ai/</guid>
+<description>Turn a short phone recording into an animated 3D scene with DeepMotion and Blender. Learn how to check foot contact, fix timing and render a finished video.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Media</category>
+</item>
+<item>
+<title>How to Disable GitHub Copilot in VS Code and Keep Chat</title>
+<link>https://techupates.blog/articles/disable-copilot-in-vs-code/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/disable-copilot-in-vs-code/</guid>
+<description>Turn off GitHub Copilot suggestions in VS Code for one language or project, pause them briefly, or disable built-in AI entirely. Check which setting wins.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>GitHub Copilot</category>
+</item>
+<item>
+<title>Does NotebookLM Train on Your Data? Google’s Rules Explained</title>
+<link>https://techupates.blog/articles/does-notebooklm-train-on-your-data/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/does-notebooklm-train-on-your-data/</guid>
+<description>Check how Google handles NotebookLM uploads, chats and feedback. Compare personal, work and school accounts before adding a private document to a notebook.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>NotebookLM</category>
+</item>
+<item>
+<title>Is Perplexity an Indian Company? What the Records Show</title>
+<link>https://techupates.blog/articles/is-perplexity-an-indian-company/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/is-perplexity-an-indian-company/</guid>
+<description>Perplexity AI is a US company with strong links to India. Check its Delaware filing, Aravind Srinivas’s IIT Madras background and the Airtel partnership.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>Perplexity</category>
+</item>
+<item>
+<title>LiteLLM Release Candidate Changes How Custom Costs Work</title>
+<link>https://techupates.blog/articles/litellm-custom-pricing-release-candidate/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/litellm-custom-pricing-release-candidate/</guid>
+<description>LiteLLM 1.116.0 RC1 changes which cost wins when a provider sends a total and how missing token rates are priced. See which deployments need a closer look.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>OpenClaw Beta Protects Archived Chats After Failed Updates</title>
+<link>https://techupates.blog/articles/openclaw-beta-chat-archive-recovery/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/openclaw-beta-chat-archive-recovery/</guid>
+<description>OpenClaw changes how cleanup checks archived chats after a failed upgrade. See what the beta preserves, where gaps can remain and how restart queues change.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>Slite Alternatives for Team Wikis and Internal Handbooks</title>
+<link>https://techupates.blog/slite-alternatives/</link>
+<guid isPermaLink="true">https://techupates.blog/slite-alternatives/</guid>
+<description>Compare Nuclino, Notion and Confluence as Slite alternatives. Check free plan limits, permissions and migration costs with a practical handbook trial.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>Alternatives</category>
+</item>
+<item>
+<title>How to Use Gemini to Call Someone on an Android Phone</title>
+<link>https://techupates.blog/articles/use-gemini-to-call-someone/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/use-gemini-to-call-someone/</guid>
+<description>Use Gemini to call a contact, a business or a phone number on Android. Choose Phone or WhatsApp and check permissions when Gemini picks the wrong app.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>Gemini</category>
+</item>
+<item>
+<title>What Is an n8n Workflow? A First Example With No API Key</title>
+<link>https://techupates.blog/articles/what-is-an-n8n-workflow/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/what-is-an-n8n-workflow/</guid>
+<description>Learn what an n8n workflow does by routing sample requests through a trigger, fields and an If node. Check each result before connecting a real account.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>n8n</category>
+</item>
+<item>
+<title>When Is It Okay to Use ChatGPT for School or Work?</title>
+<link>https://techupates.blog/articles/when-is-it-okay-to-use-chatgpt/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/when-is-it-okay-to-use-chatgpt/</guid>
+<description>Decide when to use ChatGPT for brainstorming, feedback and editing. See how to check assignment rules, protect private details and explain the help you used.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+<category>ChatGPT</category>
+</item>
+<item>
+<title>Can Humans Recognize AI Generated Images? What Tests Show</title>
+<link>https://techupates.blog/articles/can-humans-recognize-ai-generated-images/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/can-humans-recognize-ai-generated-images/</guid>
+<description>See how accurately people spot AI images in controlled studies, why a strange detail can mislead you and how to check a photo before sharing it online.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Media</category>
+</item>
+<item>
+<title>Codex CLI 0.180.0 Adds Live Progress for Long MCP Tasks</title>
+<link>https://techupates.blog/articles/codex-cli-0180-mcp-task-progress/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/codex-cli-0180-mcp-task-progress/</guid>
+<description>Codex can now follow a tool task after a server accepts it. Learn how progress appears in the terminal, what scripts receive and when input is needed.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>Glide Alternatives for Internal Apps, Forms and Dashboards</title>
+<link>https://techupates.blog/glide-alternatives/</link>
+<guid isPermaLink="true">https://techupates.blog/glide-alternatives/</guid>
+<description>Compare AppSheet, Appsmith and Retool with Glide. See how user counts, editing rights and migration work change the cost of replacing an internal app.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>Alternatives</category>
+</item>
+<item>
+<title>How AI Agents Help Executives Prepare for Better Meetings</title>
+<link>https://techupates.blog/articles/how-ai-agents-help-executives/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-ai-agents-help-executives/</guid>
+<description>Build a daily executive brief from calendars, project updates and past decisions. See which facts to check, what to leave out and how to track follow up.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Agents</category>
+</item>
+<item>
+<title>How Much Is Perplexity Pro? Monthly and Annual Costs</title>
+<link>https://techupates.blog/articles/how-much-is-perplexity-pro/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-much-is-perplexity-pro/</guid>
+<description>Compare Perplexity Pro monthly and annual prices in the US, check India App Store listings and find out what you pay today, at renewal and after tax.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>Perplexity</category>
+</item>
+<item>
+<title>How to Add Claude to PowerPoint and Check Your First Edit</title>
+<link>https://techupates.blog/articles/how-to-add-claude-to-powerpoint/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-add-claude-to-powerpoint/</guid>
+<description>Install Claude for Microsoft 365 in PowerPoint, check the publisher and account, and try a small slide edit before using the add-in on a client deck.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>Claude</category>
+</item>
+<item>
+<title>How to Cancel an n8n Cloud Subscription and Save Workflows</title>
+<link>https://techupates.blog/articles/how-to-cancel-n8n-subscription/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-cancel-n8n-subscription/</guid>
+<description>Cancel n8n Cloud from Billing, confirm renewal has stopped and save your workflows before the instance shuts down. Learn which data a backup leaves out.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>n8n</category>
+</item>
+<item>
+<title>How to Uninstall Gemini on Android and Stop It Opening</title>
+<link>https://techupates.blog/articles/how-to-uninstall-gemini/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-uninstall-gemini/</guid>
+<description>Remove the Gemini app on Android, change the default assistant, restore your power button and check what happens to your saved chats after uninstalling.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>Gemini</category>
+</item>
+<item>
+<title>How to Install GitHub Copilot CLI on Windows, Mac and Linux</title>
+<link>https://techupates.blog/articles/install-github-copilot-cli/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/install-github-copilot-cli/</guid>
+<description>Install GitHub Copilot CLI with WinGet, Homebrew or npm, check which executable your terminal finds and sign in safely from a small practice folder.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>GitHub Copilot</category>
+</item>
+<item>
+<title>Is a Chatbot the Same as ChatGPT? How to Tell Them Apart</title>
+<link>https://techupates.blog/articles/is-a-chatbot-the-same-as-chatgpt/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/is-a-chatbot-the-same-as-chatgpt/</guid>
+<description>Learn how a scripted chatbot differs from ChatGPT, why businesses use their own assistants and how to tell which service can actually check your order.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>ChatGPT</category>
+</item>
+<item>
+<title>NotebookLM vs ChatGPT for Studying From Your Own Files</title>
+<link>https://techupates.blog/articles/notebooklm-vs-chatgpt/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/notebooklm-vs-chatgpt/</guid>
+<description>Compare Gemini Notebook, formerly NotebookLM, with ChatGPT Projects for studying PDFs, checking citations, practicing exam questions and revising drafts.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>NotebookLM</category>
+</item>
+<item>
+<title>OpenCode 2.6.7 Adds Screen Reader Controls and Speech Cues</title>
+<link>https://techupates.blog/articles/opencode-screen-reader-session-export/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/opencode-screen-reader-session-export/</guid>
+<description>OpenCode 2.6.7 gives desktop users a screen reader setting and spoken task updates. See how browse mode works and what a Markdown session export includes.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>Can ChatGPT Voice Read Word Documents Aloud Accurately?</title>
+<link>https://techupates.blog/articles/can-chatgpt-voice-read-word-documents/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/can-chatgpt-voice-read-word-documents/</guid>
+<description>Find out how to discuss a DOCX file with ChatGPT Voice, what to do when the attachment is missing and when to use Word Read Aloud for exact playback.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>ChatGPT</category>
+</item>
+<item>
+<title>Claude Code 2.1.354 Moves Opus and Sonnet Defaults to 5.6</title>
+<link>https://techupates.blog/articles/claude-code-opus-sonnet-56-defaults/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/claude-code-opus-sonnet-56-defaults/</guid>
+<description>Claude Code moves many saved model choices to 5.6. See how the update affects pinned IDs, effort settings, Enterprise access and fast mode by provider.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>Does Grok AI Generate Videos? How to Make a Short Clip</title>
+<link>https://techupates.blog/articles/does-grok-ai-generate-videos/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/does-grok-ai-generate-videos/</guid>
+<description>See how Grok Imagine turns text or photos into video, which settings affect your clip, how API costs add up and what to save before a result link expires.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Media</category>
+</item>
+<item>
+<title>Does NotebookLM Have an API? Personal and Business Access</title>
+<link>https://techupates.blog/articles/does-notebooklm-have-an-api/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/does-notebooklm-have-an-api/</guid>
+<description>Compare the Gemini Notebook API for personal accounts with the business API, check OAuth requirements and fix common errors when adding your first source.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>NotebookLM</category>
+</item>
+<item>
+<title>How to Activate Gemini on Android by Touch or by Voice</title>
+<link>https://techupates.blog/articles/how-to-activate-gemini-on-android/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-activate-gemini-on-android/</guid>
+<description>Set up Gemini as your Android assistant, enable Hey Google if needed and find out why your power button, microphone or voice shortcut may behave differently.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>Gemini</category>
+</item>
+<item>
+<title>How to Download a Claude Chat Session and Keep Your Files</title>
+<link>https://techupates.blog/articles/how-to-download-a-claude-chat-session/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-download-a-claude-chat-session/</guid>
+<description>Save one Claude conversation as a PDF or request an account export. Learn what the ZIP leaves out, when links expire and how to check your saved copy.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>Claude</category>
+</item>
+<item>
+<title>How to Update n8n on Cloud, Docker Compose and npm Safely</title>
+<link>https://techupates.blog/articles/how-to-update-n8n/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/how-to-update-n8n/</guid>
+<description>Choose the right n8n update method, protect credentials and workflow data, check the npm version boundary and test a real trigger after the restart.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>n8n</category>
+</item>
+<item>
+<title>Is Perplexity Anthropic? Who Runs the App and Builds Claude</title>
+<link>https://techupates.blog/articles/is-perplexity-owned-by-anthropic/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/is-perplexity-owned-by-anthropic/</guid>
+<description>See why Claude appears in Perplexity, which company provides each service and how to check the right account, receipt and terms before contacting support.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>Perplexity</category>
+</item>
+<item>
+<title>OpenClaw Beta Lets Backup Models Resume After Quota Limits</title>
+<link>https://techupates.blog/articles/openclaw-beta-tool-result-recovery/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/openclaw-beta-tool-result-recovery/</guid>
+<description>OpenClaw&apos;s new beta can reuse recorded tool results after a model hits its quota. See which delegated jobs it can track and when a retry still needs review.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI News</category>
+</item>
+<item>
+<title>How to Sign Out of GitHub Copilot in VS Code or Switch IDs</title>
+<link>https://techupates.blog/articles/sign-out-github-copilot-vs-code/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/sign-out-github-copilot-vs-code/</guid>
+<description>Sign out of GitHub Copilot in VS Code, select a different account for one workspace and check why the editor still shows a Free plan or an old login.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>GitHub Copilot</category>
+</item>
+<item>
+<title>Softr Alternatives for Client Portals and Internal Apps</title>
+<link>https://techupates.blog/softr-alternatives/</link>
+<guid isPermaLink="true">https://techupates.blog/softr-alternatives/</guid>
+<description>Compare Noloco, Stacker and GlideOS with Softr using real plan limits, sample client counts and a practical migration test for your portal and team.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>Alternatives</category>
+</item>
+<item>
+<title>Which Tasks Suit Agentic AI? A Practical Selection Test</title>
+<link>https://techupates.blog/articles/which-tasks-suit-agentic-ai/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/which-tasks-suit-agentic-ai/</guid>
+<description>Learn which tasks suit agentic AI with a missing delivery example, a simple test for choosing tools and a way to compare results with a fixed workflow.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Agents</category>
+</item>
+<item>
+<title>Should AI Agents Have Their Own Identity and Permissions?</title>
+<link>https://techupates.blog/articles/ai-agent-identity-and-access/</link>
+<guid isPermaLink="true">https://techupates.blog/articles/ai-agent-identity-and-access/</guid>
+<description>Decide when an AI agent should use its own identity or act for a person. Follow a support ticket from lookup to approval and learn how to check access.</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI Agents</category>
+</item>
+</channel>
+</rss>
