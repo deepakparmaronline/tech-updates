@@ -1,138 +1,68 @@
 ---
-title: "Can You Password Protect Claude Chats? A Practical Privacy Guide"
-description: "Claude does not document a password lock for each chat. Learn how Incognito Chats, memory controls, account security, and device locks protect conversations."
-category: "Claude"
-author: "Tech Updates"
-date: "2026-11-10"
-readingTime: "9 min read"
-featuredImage: "/images/password-protect-claude-chats.svg"
+title: Can You Password Protect Claude Chats on a Shared Device?
+description: Check who can reopen a Claude chat on your phone, in a browser or through a shared link. See what an app lock, Incognito and turning off Memory each protect.
+category: Claude
+author: Deepak Parmar
+date: '2026-11-10'
+readingTime: 4 min read
+featuredImage: /images/password-protect-claude-chats.svg
 tags:
-  - "Claude chat privacy"
-  - "password protect Claude chats"
-  - "Claude Incognito Chats"
-  - "Claude memory controls"
-  - "Anthropic privacy"
+- Claude
+- Chat privacy
+- Sharing
+- iPhone
 keyTakeaways:
-  - "Anthropic's current public help pages do not document a separate password or PIN lock for an individual Claude conversation."
-  - "Incognito Chats are not saved to normal chat history or memory, but they are not a password-protection feature."
-  - "Incognito Chats can be retained for 30 days for safety, and Team or Enterprise policies may add export and retention rules."
-  - "Turning memory off for one chat is different from starting an Incognito Chat because the conversation can remain in history."
-  - "A shared public chat link can be opened by anyone who has it, so private conversations should not be shared that way."
-faqs:
-  - question: "Can I put a password on one Claude conversation?"
-    answer: "Anthropic's current public help pages do not document a per-conversation password or PIN lock. Use your device's own account lock and sign out of shared devices instead."
-  - question: "Does Incognito Chat password protect a conversation?"
-    answer: "No. Incognito Chat changes whether a conversation is saved to normal history and memory. It does not add a password or prevent someone with access to your signed-in device from using the account."
-  - question: "Are Claude Incognito Chats deleted immediately?"
-    answer: "No. Anthropic says Incognito Chats can be retained for 30 days for safety. Team and Enterprise accounts can also be subject to organizational retention and data-export policies."
-  - question: "Can I turn off memory for one Claude chat?"
-    answer: "Yes. Anthropic documents a per-chat memory control in the plus menu before you send the first message. The chat stays in history, but Claude does not use or add memory for that conversation."
-  - question: "Can other people see my Claude chats?"
-    answer: "Your normal chats are not automatically public, but a public share link can be opened by anyone who has the link. Review the share setting and revoke a link if it should no longer be available."
-  - question: "Does deleting a Claude chat remove it from memory?"
-    answer: "Not necessarily. Anthropic's current memory guidance says memory entries can remain after a conversation is deleted, so review and delete saved memory separately when needed."
+- A phone app lock leaves separate browser sessions untouched.
+- Turning off Memory for one conversation still leaves it in your history.
+- Review the invitation, link and snapshot before sharing a conversation.
+faqs: []
+updated: '2026-12-27'
+editorialContribution: A three route privacy check traces how the same chat could be reached from an app, browser or shared snapshot. Includes a harmless rehearsal and an invitation audit.
+editorialFormat: flexible
 ---
-If you want to keep one Claude conversation private, it is natural to look for a password or PIN option. Anthropic's current public help pages describe chat history, memory controls, Incognito Chats, and sharing settings, but they do not document a separate password lock for an individual conversation.
 
-That distinction matters. A private chat is not the same as a password-protected chat. Incognito mode can keep a conversation out of normal history and memory, but it does not lock the account on a device that is already signed in. This guide explains the available controls and the safest way to use them.
+You lock the Claude app on your phone, hand it to a friend and remember that Claude is also open in Safari. Can they still see yesterday's chat?
 
-## Short Answer
+If the browser is signed in to the same account and can open that conversation, yes. The lock on the app does nothing to the browser tab. Anthropic's published controls do not document a separate password or PIN that travels with one saved Claude conversation.
 
-There is no per-chat password or PIN feature documented in the current Claude help pages reviewed for this guide. You cannot rely on a separate password being required whenever someone opens one specific conversation. If another person can use your unlocked device and your signed-in Claude account, they may be able to open the same account.
+Which control helps depends on how someone could reach the text. Start with the route they already have.
 
-Use your device's own screen lock, keep your operating-system account private, and sign out of Claude when you use a shared computer. If your goal is to stop Claude from saving or using one conversation as memory, use Incognito Chat or the per-chat memory control. Those settings change how Claude handles the conversation; they do not add access protection.
+## Someone is borrowing your phone
 
-Also check whether you have shared a conversation. A public chat link is a separate sharing feature. Anyone who has that link can view the shared snapshot, so do not use it for private material. If you already created a link, review the sharing settings and turn it off if the link should no longer work.
+On an iPhone that supports app locking, touch and hold the Claude icon on the Home Screen. If **Require Face ID** appears, select it and confirm. Your phone may offer Touch ID or a passcode instead. [Apple explains how app locking works](https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios), including when authentication is required again.
 
-## What the Question Really Means
+Consider who knows the device passcode. If that person can use the same code to open the app, the lock may do little for you.
 
-The phrase password-protected chat can refer to several different needs. You may want to stop another person who uses your laptop from reading a conversation. You may want Claude not to remember information from a chat. You may want a conversation to disappear from your history. Or you may want to stop a shared link from being opened by someone outside your account.
+### Rehearse the handoff with a harmless message
 
-Those are different controls. A device password protects access to the computer or phone. An account sign-in protects access to Claude itself. Memory controls affect whether Claude uses or saves information for future conversations. Incognito Chat changes whether the chat appears in normal history. Sharing settings control whether another person can open a link.
+Before lending a device, try this yourself with a regular conversation containing only a made up shopping list. Use a distinctive word such as “kumquat” so you can recognize the chat without opening anything personal.
 
-Using the wrong control can create a false sense of privacy. For example, starting an Incognito Chat does not stop a person who can open your signed-in browser from using the account. Turning off memory does not hide the conversation from the chat list. Deleting a chat does not necessarily remove every memory entry that may have been created from it.
+1. Quit the locked app and reopen it. Check that the authentication screen appears before any conversation is visible.
+2. Open each browser you normally use for Claude. Check whether you can find the shopping list without signing in again.
+3. Look for any exported copy you saved to Files or Downloads. Test whether you can open the copy with Claude closed.
 
-## How It Works
+Treat every successful route separately. Sign out of the browser before the handoff if it opens your history. Keep downloaded copies in a location only you can access. If you cannot isolate your sessions, use a separate device account or avoid lending the unlocked device.
 
-Anthropic's Incognito Chat feature is designed for a conversation that should not be saved to normal chat history or Claude memory. On the web, the help page says to start a new chat outside a Project and select the ghost icon. The conversation is not added to your normal history and Claude does not use it to build memory from that chat.
+This is a check for you to perform. We did not test a personal iPhone or Claude account.
 
-Incognito does not mean instant deletion. Anthropic says these chats can be retained for 30 days for safety. On Team and Enterprise plans, Incognito Chats can also be included in organizational data exports and follow the organization's retention policy. A company administrator may therefore have different compliance visibility than an individual user expects.
+## Someone already has a link
 
-There is also a separate memory control for a single chat. Anthropic says you can turn off Memory from the plus menu before sending the first message. In that mode, Claude does not use or add memory for the chat, but the conversation remains in your history. You can still find it later, so this option is not the same as Incognito Chat.
+A phone lock cannot withdraw a link. Open **Settings > Privacy > Shared chats** on Claude and find the conversation. Then open its sharing settings. Look for both the audience and what was visible at the moment of sharing.
 
-Claude can also search and reference past conversations when that feature is enabled for your account. The help page describes a setting that controls whether Claude can search previous chats. Turning that setting off limits that kind of cross-chat reference, but it does not create a password lock or remove the conversations from your history.
+**An email invitation** is tied to the address you invited. Forwarding the invitation alone does not let a different account in. The invitation includes your name and the chat title, so even the title deserves a quick review. [Anthropic's invitation guide](https://support.claude.com/en/articles/16762496-share-a-chat-with-specific-people) describes how to remove someone under **People with access** or turn off the entire share.
 
-## Practical Steps
+**A public link** lets anyone with the URL view the snapshot without signing in. Anthropic says Team and Enterprise users cannot create these public links. On plans that allow them, switch sharing off to invalidate the link. A search engine instruction to keep the page out of results does nothing to stop a recipient opening the URL. See the [public link rules](https://support.claude.com/en/articles/16762437-public-links-for-shared-chats).
 
-If you use Claude on a shared computer, begin with the device. Use a separate operating-system account, set a strong screen-lock password, and lock the screen whenever you leave. Do not save your sign-in session on a public or shared browser. When you finish, sign out of Claude and close the browser window.
+Here's an easy mistake. You attach a proposal, ask Claude to extract the budget, then share the result for feedback. The public snapshot excludes the attached file. The budget printed in the reply is still visible. Read the conversation from the first message through the shared answer, including any artifacts.
 
-If you want one conversation not to become part of Claude's normal history, start a new chat outside a Project and select the ghost icon to use Incognito Chat. Check that the interface shows the Incognito state before you enter information. Do not assume that opening a normal chat and then switching a setting later will change the earlier messages.
+Messages added after an invitation stay outside its snapshot unless you update the share. Turning sharing off cannot recall a screenshot. Within an organization, some recipients may also be able to continue a shared conversation with a copy of its files.
 
-If you want the chat to stay in history but not affect memory, start a new conversation and turn off Memory in the plus menu before the first message. This is useful for a one-off question where you still want to find the conversation later. If you want to stop Claude from searching earlier chats, open Settings and look for the Search and reference chats control in the Memory area.
+## You want a new conversation to stay out of history
 
-Finally, review sharing. Open a conversation's Share menu or the shared-chats area in Settings. If a public link is active, turn it off when it is no longer needed. Anthropic says anyone with the link can open the snapshot, even if they do not have a Claude account. Treat a public link as public, even if you only sent it to one person.
+For a new chat outside a project, select the ghost icon before typing. [Anthropic's Incognito instructions](https://support.claude.com/en/articles/12260368-use-incognito-chats) describe the tradeoff. Claude skips existing memory and keeps the conversation out of normal history and future memory entries. You cannot convert it to a saved regular chat later.
 
-## Common Problems
+Incognito still has a default retention period of 30 days. Organizational policies can extend that period, and account owners can receive these chats in organizational exports. Follow your workplace rules for restricted material.
 
-The most common misunderstanding is that Incognito Chat is a private vault. It is not. It changes how the conversation is saved and used for memory, but it does not ask for a second password when the account is already open. A person who can use your unlocked device may still be able to interact with the signed-in account.
+Inside a project, you may see a **Memory** switch in the plus menu instead. Turning it off before your first message prevents memory use and updates in that conversation. The chat remains in history and can still appear in searches of past conversations. That detail matters if you are [managing Claude memory](/articles/does-claude-have-memory/) on a shared computer.
 
-Another misunderstanding is that turning off memory removes the conversation from history. Anthropic documents a separate per-chat memory control. The chat remains in history, and Claude may still find it through past-chat search if that feature is enabled. Use Incognito when the goal is to keep a conversation out of normal history.
-
-A third problem is shared links. A private conversation can become visible to other people if you create a public share link. The link is not restricted to the person you sent it to. Someone can forward it or copy the content. Turning off the link prevents new visitors from opening the Claude-hosted snapshot, but it cannot remove screenshots or copies already made elsewhere.
-
-Team and Enterprise accounts need extra care. Incognito Chats can appear in organizational data exports and can follow an administrator's retention policy. A feature that keeps a chat out of a user's normal history does not necessarily remove it from all compliance systems.
-
-## What Does Not Work
-
-There is no documented way to add a unique password to one existing Claude conversation. Do not rely on a browser bookmark, a renamed chat, or an Incognito setting as a substitute for an account lock. Those steps do not stop another person who can already use your signed-in session.
-
-Turning off memory is not a way to hide a chat. The conversation remains in the history list. Deleting a conversation is also not the same as immediately removing all associated data. Anthropic says deleted consumer chats are removed from history immediately and deleted from backend systems within 30 days, subject to its stated exceptions.
-
-Do not send a public link to a chat that contains private documents, client information, account details, or personal messages. A link that is hard to guess is still a link that can be forwarded. If the chat has already been shared, turn off the link and consider what copies may have been made by viewers.
-
-## Safety and Limitations
-
-The safest approach is to avoid putting information in a chat that you would not want exposed if someone gained access to your account. Use a password manager for credentials, not a conversation. Remove account numbers, passwords, private keys, and unnecessary personal information before asking an AI assistant to work with a document.
-
-For a personal device, keep the operating-system account protected and use the device's screen lock. For a work account, follow your organization's data and retention policy. If you need a conversation to be unavailable to colleagues, check the Team or Enterprise sharing and export rules rather than assuming the same controls apply as on an individual plan.
-
-Anthropic's help pages can change as new privacy and memory features roll out. The guidance here reflects the public pages reviewed on November 10, 2026. Check the current [Incognito Chats guide](https://support.claude.com/en/articles/12260368-use-incognito-chats), [chat search and memory guide](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context), and [privacy retention page](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data/) before relying on a setting for sensitive work.
-
-## Key Takeaways
-
-- Claude does not currently document a password lock for an individual chat.
-- Incognito Chat changes history and memory behavior, not account access.
-- Incognito Chats can be retained for 30 days for safety.
-- A per-chat memory switch leaves the conversation in history.
-- Public share links can be opened by anyone who has the link.
-
-## Related Reading
-
-For more on Claude's cross-chat behavior, read [does Claude have memory](/articles/does-claude-have-memory/) and [how to use Claude](/articles/how-to-use-claude/). For plan and usage context, see [how many tokens Claude Pro includes](/articles/how-many-tokens-in-claude-pro/).
-
-### Sources and further reading
-
-- [Use Incognito Chats](https://support.claude.com/en/articles/12260368-use-incognito-chats)
-- [Use Claude's chat search and memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
-- [How long does Anthropic store your data?](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)
-- [Public links for shared chats](https://support.claude.com/en/articles/16762437-public-links-for-shared-chats)
-
-## FAQ
-
-**Can I lock one Claude chat with a PIN?**  
-Anthropic's current public documentation does not describe a per-chat PIN or password. Protect access to your device and account instead.
-
-**Is an Incognito Chat invisible to everyone?**  
-No. It is not saved to normal chat history or memory, but Anthropic says it can be retained for safety. Team and Enterprise accounts may also include it in data exports.
-
-**Can I use Incognito Chat inside a Project?**  
-Anthropic's current help page says Incognito Chat is available outside Projects. For a chat inside a Project, you can use the per-chat Memory control instead.
-
-**Will turning off memory delete my old chats?**  
-No. It controls memory behavior. Your existing conversations remain in history unless you delete them separately.
-
-**Can someone open a Claude chat if I send a link?**  
-Anyone who has a public share link can open its snapshot. Turn off sharing when it is no longer needed, and do not share sensitive conversations publicly.
-
-**Does deleting a chat remove its memory entry?**  
-Not always. Anthropic's memory guidance says memory entries can remain after a conversation is deleted. Review the memory settings and remove any information you do not want retained.
+If your goal is to keep a chat for tomorrow while hiding it from another person who uses the same login, neither setting solves that problem. Use separate accounts before you start.
