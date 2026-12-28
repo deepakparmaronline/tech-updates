@@ -301,3 +301,4 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-25,how-perplexity-handles-user-data,Perplexity,,how does perplexity ai handle user data,data/semrush/queues/perplexity.csv
 2026-12-26,monitor-n8n-remotely,n8n,,how to monitor n8n remotely,data/semrush/queues/n8n.csv
 2026-12-27,can-github-copilot-read-pdf,GitHub Copilot,,can github copilot read pdf,data/semrush/queues/github-copilot.csv
+2026-12-28,can-claude-read-excel-files,Claude,,can claude read excel files,data/semrush/queues/claude.csv
