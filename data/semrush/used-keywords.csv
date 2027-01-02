@@ -306,3 +306,4 @@ used_on,article_slug,category,canonical_topic,primary_keyword,source_queue
 2026-12-30,export-chatgpt-to-claude,Claude,,how to export chatgpt to claude,data/semrush/queues/claude.csv
 2026-12-31,export-github-copilot-chat,GitHub Copilot,,how to export github copilot chat,data/semrush/queues/github-copilot.csv
 2027-01-01,upload-powerpoint-to-notebooklm,NotebookLM,,can you upload powerpoint to notebooklm,data/semrush/queues/notebooklm.csv
+2027-01-02,delete-n8n-workflow,n8n,,how to delete n8n workflow,data/semrush/queues/n8n.csv

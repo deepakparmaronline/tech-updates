@@ -1,123 +1,62 @@
 ---
-title: "Can Perplexity Generate Video? Features, Limits, and Options"
-description: "Learn how to distinguish video generation from video search or analysis in Perplexity, check current account features, and choose a safe next step before switching tools."
-category: "Perplexity"
-author: "Tech Updates"
+title: Can Perplexity Generate Video? Plan a 20 Second Edit
+description: See which Perplexity plans generate clips, how a reference photo works and why three clips need 21 seconds of footage for a 20 second edit with fades.
+category: Perplexity
+author: Deepak Parmar
 date: 2026-11-01
-readingTime: "9 min read"
-featuredImage: "/images/perplexity-video-capabilities-guide.svg"
+readingTime: 4 min read
+featuredImage: /images/perplexity-video-capabilities-guide.svg
 tags:
-  - "Perplexity video"
-  - "AI video tools"
-  - "Perplexity features"
-  - "video generation"
-  - "AI search"
+- Perplexity
+- Video generation
+- FFmpeg
 keyTakeaways:
-  - "Video generation, finding videos on the web and analyzing an uploaded clip are separate capabilities, so check which task the product actually supports."
-  - "Use the current Perplexity interface and official help center to confirm feature availability for your account instead of relying on an old tutorial."
-  - "If you need a finished video file, choose a tool that explicitly supports that output and use Perplexity for research or script verification when useful."
-faqs:
-  - question: "Can Perplexity generate video?"
-    answer: "Do not assume video generation is available just because a product can search for videos or work with other media. Check the current Perplexity interface and official help center."
-  - question: "Is video search the same as video generation?"
-    answer: "No. Video search finds existing clips, while generation creates a new video file. Summarizing a video is another separate task."
-  - question: "Can Perplexity analyze an uploaded video?"
-    answer: "File and media support can vary by product and account. Check current official documentation and do not assume every format or clip length is supported."
-  - question: "What should I use if I need an AI video?"
-    answer: "Use a service that clearly documents video generation, supported inputs, export options and rights. Verify current availability before paying or uploading private material."
-  - question: "Can Perplexity help write a video script?"
-    answer: "An AI search assistant can help gather information and outline a script, but you should verify factual claims against cited primary sources before recording or publishing."
-  - question: "Are AI video tools safe for private footage?"
-    answer: "Review the tool's data policy, retention settings, access controls and rights terms before uploading personal, customer or confidential footage."
+- Perplexity lists video generation for Pro, Max, Enterprise Pro and Enterprise Max. Its guide puts the maximum at eight seconds per clip.
+- A single attached image becomes the opening frame. Download the result before trying a different prompt.
+- Two half second crossfades use one second of overlap. Budget for that second when choosing shots.
+faqs: []
+updated: '2027-01-02'
+editorialContribution: A timed FFmpeg comparison using three color clips shows why an eight plus eight plus four edit comes up short and how to meet a 20 second brief.
+editorialFormat: flexible
 ---
-## Short Answer
 
-To answer whether Perplexity can generate video, first separate three tasks: finding existing videos, analyzing a clip, and creating a new video file. They are not interchangeable. The current Perplexity interface and official help center are the best places to confirm which media features are available to your account.
+Yes. Perplexity can generate a new video from a prompt on Pro, Max, Enterprise Pro and Enterprise Max. In its [video generation guide](https://www.perplexity.ai/help-center/en/articles/11985060-generating-videos-with-perplexity), Perplexity lists web, iOS and Android support. Each clip can run **up to eight seconds** and may include audio.
 
-Start with the official [Perplexity website](https://www.perplexity.ai/) and [Perplexity Help Center](https://www.perplexity.ai/help-center/en/). Those external pages could not be reopened during this repository only run, so this guide does not claim that a particular video generation feature is currently available or unavailable to every user. It gives you a safe way to check before you plan a workflow or pay for another tool.
+If you need a 20 second video, plan an edit. Three clips could be enough. The surprise comes when you put them on a timeline and the last frame arrives a second early.
 
-## What the Question Really Means
+## Make one shot you can use
 
-When people ask whether Perplexity can generate video, they may mean different things. One person wants an AI generated clip from a text prompt. Another wants to search the web for videos about a topic. A third wants to upload a recording and ask for a summary. A fourth wants a script, storyboard or list of shots that can be used in a video editor.
+Say you want a short film about a potter's workbench. Open Perplexity, enter the prompt in the search bar, select a search mode and submit. Specify the output and a single action. Here's a starting point.
 
-The output matters. A web search result may link to a video that already exists. A summary may describe a clip but does not create a new one. A generated video is a new media asset that must be rendered, reviewed and exported. Before selecting a tool, write down the exact output you need.
+> Generate a short video. A blue clay bowl turns slowly on a potter's wheel, viewed from slightly above. The camera stays still. Keep the whole rim in frame, with space around the bowl. No lettering.
 
-Perplexity is known as an answer and research product, but product features can change. Do not infer video generation from the presence of image features, file uploads or search results. Check the current interface and documentation for the exact operation, supported inputs, output format and any account limits.
+If you already have a photograph of the bowl, attach it only if you have permission to use it. Perplexity takes one image as the first frame. Before spending a generation on it, check the crop. A rim cut off in the source photograph will already be missing at the start.
 
-## How It Works
+Look for playback and the download option. A list of pottery videos is a search result. A paragraph describing camera angles is a script. Neither gives you footage to cut. Download a usable take before trying another one.
 
-A media feature usually has a defined workflow. It may accept a prompt, a file, a URL or a search query. It may return text, a citation, an existing video link, an image or a generated asset. The product's interface should make the result type clear. If the result is only a link or outline, it is not a finished generated video.
+[Perplexity's prompting tips](https://www.perplexity.ai/help-center/en/articles/13645819-tips-for-getting-better-answers-from-perplexity) recommend revising the prompt to get another version. You cannot open the generated clip inside Perplexity and change just the final two seconds. If only the end is wrong, trimming the saved file in an editor may be enough.
 
-The same distinction matters when comparing AI tools. A research assistant can help gather background facts, identify sources and draft a script. A dedicated video generator may create motion from text or images. A video editor may assemble clips, captions, voiceover and transitions. Some products combine several of these steps, but the name of a tool does not prove that every step is included.
+## Where the missing second went
 
-For a business workflow, keep the stages separate. Use research to confirm facts, script writing to organize the message, media generation to create visuals, and editing to check timing and accessibility. Review the output before publication, especially if it includes a person, a logo, a product claim or a statement about a real event.
+A crossfade shows the end of one shot while the next one is already playing. Count that stretch once. Three shots have two joins, so two half second overlaps take one second off the combined running time.
 
-## Practical Steps
+We checked this on January 2, 2027 using FFmpeg 7.1.6 on Linux. We used solid red, blue and white test clips at 24 frames per second, applied two half second fades with the xfade filter and read the resulting files with ffprobe.
 
-1. **Define the deliverable.** Decide whether you need a new video, an existing clip, a transcript, a summary, a script or a storyboard.
-2. **Check the current product interface.** Look for an explicit video creation or export option. Do not treat a search result or a text outline as generation.
-3. **Read the official help page.** Confirm supported formats, account access, region, limits and export behavior. If the documentation does not describe the feature, do not assume it exists.
-4. **Use a harmless test.** If the product offers a video feature, test it with a simple non confidential prompt and inspect the result. Do not upload customer footage during an initial test.
-5. **Verify the output.** Check that a file was actually generated, that it can be downloaded and played, and that its dimensions, duration and audio meet your needs.
-6. **Compare specialist tools.** If the product does not offer the output you need, compare video tools using their official documentation. Check rights, data retention, commercial use and export controls.
-7. **Use Perplexity for research when helpful.** It can be useful to gather context or locate sources for a script, but verify every factual claim against the original material.
-8. **Keep the workflow documented.** Record the tool, version, input, output and review steps so the team knows what was generated and what still needs editing.
+| Source lengths | Transition starts on the timeline | Frames measured | Final duration |
+| --- | --- | --- | --- |
+| 8, 8 and 4 seconds | 7.5 and 15 seconds | 456 | 19 seconds |
+| 7, 7 and 7 seconds | 6.5 and 13 seconds | 480 | 20 seconds |
 
-## Common Problems
+This tested the edit timing only. We didn't generate footage in a paid Perplexity account. The same arithmetic works in an editor where you overlap the clips yourself. Some editors use spare frames beyond your trim points to preserve duration. Check the end time before adjusting anything.
 
-A common mistake is confusing a video link with a generated asset. If the answer includes a YouTube link or a list of clips, that is search or discovery. It does not mean the service created the video. Likewise, a written storyboard is a planning document, not a rendered file.
+For the bowl film, try seven usable seconds each of wet clay turning, a glaze brush moving across the surface and the finished bowl on a shelf. The second clip starts at 6.5 seconds and ends at 13.5. Start the last one at 13. You now have room for both transitions.
 
-Another problem is assuming that one account's interface represents every account. Features may depend on product version, subscription, region or staged rollout. If a tutorial shows a button you do not see, verify the current official documentation instead of trying unofficial extensions or hidden endpoints.
+Watch the joins without sound. A bowl changing shape halfway through a dissolve is distracting. If the shots don't match, use straight cuts. With no overlap, eight plus eight plus four works as originally planned.
 
-If a video feature is present but the output fails, identify where the process stopped. Did the prompt submit? Did the service return an error? Was a preview generated but no file exported? Did the download fail? These are different failures. Save the error text and test a small prompt before changing account settings or paying for a new plan.
+## Before requesting another take
 
-## What Does Not Work
+Measure the clips you actually received. Eight seconds is a ceiling. If you have only 18 good seconds, you could use a still of the completed bowl for two seconds with straight cuts. That also gives viewers time to read a closing caption added in the editor. Listen across the cuts separately because generated sound can change abruptly.
 
-Do not pay for a tool based on an unverified claim that it creates video. Do not upload confidential footage to see what happens. Do not assume a product's ability to search, summarize or generate images means it can generate video too.
+Pro includes [limited video access](https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro). The general video guide describes a rolling 30 day replenishment period and doesn't promise a fixed count for individual Pro users. Avoid budgeting around a number from another plan. Check your account before committing to a series of retakes.
 
-Avoid using unsupported API endpoints or browser scripts to unlock a hidden media feature. Such methods can break, expose account data or violate service terms. Use documented interfaces and official integrations. If a tool does not provide the needed output, choose a documented alternative rather than trying to force it.
-
-## Safety and Limitations
-
-Video can include faces, voices, location details and private business information. Before uploading footage, review the tool's data controls, retention terms, permissions and commercial use rights. If other people appear in a clip, confirm you have permission to process and publish it. AI generated footage can also mislead viewers if it depicts a real person or event inaccurately, so label synthetic material when context requires it.
-
-This is a capability checking guide, not a live test of every Perplexity account. The official references above were not reopened during this GitHub only run. Check the current product and help center before relying on a feature, limit or account rule.
-
-A simple acceptance test can prevent confusion when a team evaluates media tools. Write down the required format, duration, aspect ratio, audio behavior and whether the result must be downloadable. Then test the same brief in each candidate tool and record the actual output. Do not compare a polished exported file with a search result or a text outline.
-
-## Key Takeaways
-
-- Confirm whether you need search, analysis, a script or a new video file.
-- Use official documentation to verify the current feature and its limits.
-- Review rights, privacy and the final output before publishing generated media.
-
-## Related Reading
-
-- [Can Perplexity generate images? What to check first](/articles/can-perplexity-generate-images/)
-- [What is Perplexity Finance? A practical research guide](/articles/what-is-perplexity-finance/)
-
-## FAQ
-
-### Does Perplexity search for videos?
-
-Search results may include video links depending on the query and current product behavior. Finding an existing video is different from creating a new one, so check the result type.
-
-### Can Perplexity create a video from text?
-
-Do not assume it can. Look for a documented video generation feature in the current interface and official help center before planning a workflow around it.
-
-### Is summarizing a video the same as generating one?
-
-No. A summary is text about existing material. Generation creates a new media asset. Check the specific feature and output format offered by the product.
-
-### What should I use for a finished AI video?
-
-Choose a tool that documents video generation, export, supported inputs and usage rights. Confirm the current plan and limits before uploading files or paying.
-
-### Can Perplexity help with a video script?
-
-It can be useful for research and outlining, but verify the claims against original sources. A script still needs editing, production and a review of the finished video.
-
-### What should I check before uploading footage?
-
-Review privacy, retention, access, commercial rights and consent. Avoid uploading sensitive footage until you know how the service handles it.
+If the mobile app offers no generation result, confirm the signed-in subscription and try the web version with a simple original subject. Read any moderation message before proceeding. For a static opening card, [Perplexity image generation](/articles/can-perplexity-generate-images/) may be all you need.
